@@ -1,0 +1,716 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+@layer base {
+  html, body { margin: 0; padding: 0; }
+  body { overscroll-behavior: none; }
+  main > :first-child { margin-top: 0 !important; }
+  main > :last-child { margin-bottom: 0 !important; }
+}
+::-webkit-scrollbar { display: none; }
+
+/* Pergamena e Cornici Codice Miniato */
+.parchment-bg {
+  background-color: #f4ead2;
+  background-image:
+    radial-gradient(ellipse at 25% 15%, #fff8f2 0%, #f4ead2 55%, #e6d7b8 100%);
+}
+
+.codex-frame {
+  position: relative;
+  border: 2px solid #8d7433;
+  box-shadow: inset 0 0 0 4px #faf2ea, inset 0 0 0 5.5px rgba(141, 116, 51, 0.55), 0 8px 24px rgba(37, 26, 0, 0.08);
+}
+
+.codex-frame::before,
+.codex-frame::after {
+  content: "❦";
+  position: absolute;
+  color: #8d7433;
+  font-size: 16px;
+  line-height: 1;
+  pointer-events: none;
+  opacity: 0.85;
+}
+.codex-frame::before {
+  top: 8px;
+  left: 10px;
+}
+.codex-frame::after {
+  bottom: 8px;
+  right: 10px;
+  transform: rotate(180deg);
+}
+
+.codex-card {
+  position: relative;
+  border: 1.5px solid #8d7433;
+  box-shadow: inset 0 0 0 3px #fff8f2, inset 0 0 0 4px rgba(141, 116, 51, 0.35), 0 4px 14px rgba(37, 26, 0, 0.06);
+}
+
+.drop-cap::first-letter {
+  font-family: 'Cinzel', serif;
+  float: left;
+  font-size: 3.1rem;
+  line-height: 0.82;
+  padding-top: 4px;
+  padding-right: 10px;
+  padding-bottom: 2px;
+  color: #725b1d;
+  font-weight: 700;
+  text-shadow: 1px 1px 0 rgba(226, 195, 122, 0.6);
+}
+
+.ornament-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #8d7433;
+}
+.ornament-divider::before,
+.ornament-divider::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: linear-gradient(to right, transparent, #8d7433, transparent);
+}
+</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-background": "#1e1b16",
+          "primary-fixed-dim": "#e2c37a",
+          "surface-dim": "#e0d9d0",
+          "error-container": "#ffdad6",
+          "on-surface": "#1e1b16",
+          "secondary-container": "#efdeb9",
+          "on-tertiary-fixed": "#0b2009",
+          "surface": "#fff8f2",
+          "primary": "#725b1d",
+          "outline-variant": "#cfc5b4",
+          "outline": "#7e7667",
+          "tertiary-fixed-dim": "#b3ceaa",
+          "secondary-fixed": "#f2e1bc",
+          "on-surface-variant": "#4c4639",
+          "surface-container-low": "#faf2ea",
+          "on-tertiary-fixed-variant": "#364d31",
+          "on-tertiary-container": "#f8fff0",
+          "surface-bright": "#fff8f2",
+          "on-secondary": "#ffffff",
+          "inverse-surface": "#33302a",
+          "tertiary-container": "#637b5c",
+          "surface-container-lowest": "#ffffff",
+          "on-error": "#ffffff",
+          "on-secondary-container": "#6e6144",
+          "on-primary-fixed": "#251a00",
+          "on-secondary-fixed-variant": "#50462a",
+          "on-error-container": "#93000a",
+          "primary-fixed": "#ffdf94",
+          "secondary-fixed-dim": "#d5c5a1",
+          "surface-variant": "#e9e1d9",
+          "error": "#ba1a1a",
+          "secondary": "#695d40",
+          "surface-tint": "#725b1d",
+          "surface-container-high": "#eee7de",
+          "tertiary": "#4a6245",
+          "surface-container-highest": "#e9e1d9",
+          "on-primary": "#ffffff",
+          "on-primary-fixed-variant": "#594404",
+          "on-secondary-fixed": "#231b04",
+          "inverse-on-surface": "#f7f0e7",
+          "background": "#fff8f2",
+          "on-tertiary": "#ffffff",
+          "inverse-primary": "#e2c37a",
+          "surface-container": "#f4ede4",
+          "tertiary-fixed": "#cfeac5",
+          "on-primary-container": "#080500",
+          "primary-container": "#8d7433"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-xl": "2.5rem",
+          "margin": "2rem",
+          "gutter": "1.5rem",
+          "space-md": "1rem",
+          "space-xs": "0.25rem",
+          "space-sm": "0.5rem",
+          "space-lg": "1.5rem"
+        },
+        "fontFamily": {
+          "headline": ["Cinzel", "Cormorant Garamond", "serif"],
+          "display": ["Cinzel", "Cormorant Garamond", "serif"],
+          "body": ["EB Garamond", "Cormorant Garamond", "serif"],
+          "label": ["Cinzel", "serif"],
+          "label-sm": ["Cinzel", "serif"],
+          "label-md": ["Cinzel", "serif"],
+          "body-sm": ["EB Garamond", "serif"],
+          "headline-sm": ["Cinzel", "serif"],
+          "body-lg": ["EB Garamond", "serif"],
+          "headline-md": ["Cinzel", "serif"],
+          "headline-lg": ["Cinzel", "serif"],
+          "label-lg": ["Cinzel", "serif"],
+          "body-md": ["EB Garamond", "serif"]
+        },
+        "fontSize": {
+          "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "600" }],
+          "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }],
+          "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+          "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+          "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+          "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+          "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+          "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+          "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+        }
+      }
+    }
+  }
+</script></head><body class="font-body text-on-surface parchment-bg"><header class="fixed top-0 w-full z-50 bg-surface-container-low/95 backdrop-blur-md border-b-2 border-primary-container/60 shadow-[0_2px_12px_rgba(37,26,0,0.08)]"><div class="h-16 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between"><a class="flex items-center gap-3" data-path="home" href="#home"><img alt="Terra Soap Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnchRkcdlTqp1mIyrCpeIr_cd_2LOil1jWo-2DywXgpz72HkgDUvJrIhi_n7oXJ7_Q87irJp2XaO7t7jBrL5SY29pfRnOyNcktJxlEgSHQ-j8goevM3i2gsQcMPxQE3aGWIqH5pll2LavO8lehJ_-euSq60On29RBipzHx2_gVFerXaLIy0yIWSO-zpFTchOJ7YagbiFlrUSboHxfwdkitWBJpnunMjKMrrzW5IA"><span class="text-xl font-headline font-bold tracking-wider text-on-surface uppercase">Terra Sapone</span></a><nav class="hidden md:flex items-center gap-8" data-active-classes="bg-primary-container text-on-primary font-bold rounded px-3 py-1.5"><a class="text-sm font-label tracking-wider uppercase text-on-surface-variant hover:text-primary transition-colors" data-path="home" href="#home">Home</a><a class="text-sm font-label tracking-wider uppercase text-on-surface-variant hover:text-primary transition-colors" data-path="catalogo" href="#catalogo">Catalogo</a><a class="text-sm font-label tracking-wider uppercase text-on-surface-variant hover:text-primary transition-colors" data-path="la-nostra-storia" href="#storia">La Nostra Storia</a><a class="text-sm font-label tracking-wider uppercase text-on-surface-variant hover:text-primary transition-colors" data-path="ricette-antiche" href="#ricette">Ricette Antiche</a></nav><div class="flex items-center gap-4"><a aria-label="Carrello" class="relative p-2 rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors border border-primary-container/40" data-path="carrello" href="#carrello"><span class="material-symbols-outlined text-[22px]">shopping_bag</span><span class="absolute -top-1 -right-1 min-w-[18px] h-[18px] px-1 rounded-full bg-primary text-on-primary text-[11px] font-bold flex items-center justify-center">2</span></a><div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center border border-primary-fixed/50"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="relative w-full pt-16 overflow-hidden">
+<!-- Illustrazioni Medievali in stile Xilografia / Manoscritto sullo sfondo (SVG a bassa opacità) -->
+<div aria-hidden="true" class="pointer-events-none select-none absolute inset-0 overflow-hidden z-0"><svg class="absolute top-10 right-4 lg:right-10 w-80 h-96 opacity-[0.12]" fill="none" viewBox="0 0 240 320"><g stroke="#3b2f1e" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"><path d="M118 220 C110 240, 108 265, 118 288 C126 268, 130 242, 124 220 Z" fill="#c89d47" fill-opacity="0.45"></path><path d="M118 270 C105 282, 96 296, 88 308 M120 278 C128 292, 135 302, 144 310 M114 252 C102 260, 95 270, 90 278" stroke="#3b2f1e" stroke-width="1.2"></path><path d="M120 220 C120 170, 116 120, 126 42" stroke-width="1.8"></path><path d="M120 198 C90 185, 62 162, 54 134 C74 136, 98 158, 120 188 Z" fill="#5b7c54" fill-opacity="0.55"></path><path d="M121 178 C152 164, 178 140, 186 112 C164 116, 140 140, 121 170 Z" fill="#5b7c54" fill-opacity="0.55"></path><path d="M121 142 C94 126, 76 102, 72 78 C92 84, 108 108, 121 132 Z" fill="#5b7c54" fill-opacity="0.5"></path><path d="M123 114 C146 98, 162 78, 166 56 C148 64, 134 86, 123 106 Z" fill="#5b7c54" fill-opacity="0.5"></path><circle cx="126" cy="34" fill="#fff8f2" r="6"></circle><circle cx="116" cy="42" fill="#fff8f2" r="5"></circle><circle cx="136" cy="42" fill="#fff8f2" r="5"></circle><circle cx="126" cy="34" fill="#c89d47" r="2"></circle></g></svg><svg class="hidden md:block absolute top-[430px] -left-8 w-80 h-96 opacity-[0.12]" fill="none" viewBox="0 0 240 320"><g stroke="#3b2f1e" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"><path d="M120 196 C92 196, 86 226, 106 244 C112 252, 114 274, 102 294 C116 286, 128 266, 132 246 C152 228, 148 196, 120 196 Z" fill="#c89d47" fill-opacity="0.5"></path><path d="M108 266 C94 278, 86 292, 82 308 M126 264 C138 280, 148 294, 156 306"></path><path d="M114 196 C100 156, 76 122, 62 96 C78 90, 92 104, 100 120 C106 138, 114 166, 118 196 Z" fill="#b89b52" fill-opacity="0.45"></path><path d="M120 196 C118 148, 114 102, 122 64 C134 68, 140 88, 136 112 C132 140, 126 168, 122 196 Z" fill="#6b8a64" fill-opacity="0.45"></path><path d="M124 196 C142 158, 168 128, 184 102 C170 94, 152 108, 142 128 C132 148, 126 172, 124 196 Z" fill="#b89b52" fill-opacity="0.45"></path></g></svg><svg class="hidden md:block absolute top-[960px] -right-6 w-80 h-96 opacity-[0.12]" fill="none" viewBox="0 0 240 320"><g stroke="#3b2f1e" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"><path d="M122 280 C122 210, 120 130, 122 45" stroke-width="1.8"></path><path d="M120 280 C104 292, 92 302, 84 312 M122 280 C138 292, 150 302, 158 312"></path><path d="M121 226 C92 214, 72 192, 66 166 C88 172, 108 194, 121 218 Z" fill="#5b7c54" fill-opacity="0.5"></path><path d="M122 196 C152 184, 172 162, 178 136 C156 142, 136 164, 122 188 Z" fill="#5b7c54" fill-opacity="0.5"></path><path d="M121 154 C96 142, 80 124, 76 102 C94 108, 110 126, 121 146 Z" fill="#c89d47" fill-opacity="0.4"></path><path d="M122 124 C146 112, 162 94, 166 72 C148 78, 132 96, 122 116 Z" fill="#c89d47" fill-opacity="0.4"></path><ellipse cx="122" cy="42" fill="#8c6d46" fill-opacity="0.45" rx="8" ry="14"></ellipse></g></svg><svg class="hidden md:block absolute bottom-28 left-4 w-72 h-80 opacity-[0.12]" fill="none" viewBox="0 0 240 280"><g stroke="#3b2f1e" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"><path d="M120 200 C114 224, 112 246, 120 264 C128 246, 126 224, 120 200 Z" fill="#8c6d46" fill-opacity="0.45"></path><path d="M120 200 C118 150, 118 96, 124 46" stroke-width="1.6"></path><path d="M118 178 C88 164, 68 142, 64 118 C86 124, 106 146, 118 170 Z" fill="#5b7c54" fill-opacity="0.5"></path><path d="M121 154 C150 140, 170 118, 174 94 C152 100, 132 122, 121 146 Z" fill="#5b7c54" fill-opacity="0.5"></path><circle cx="124" cy="40" fill="#c89d47" fill-opacity="0.5" r="7"></circle></g></svg><div class="absolute inset-0 opacity-[0.06]" style="background-image: radial-gradient(circle at 20% 30%, #8d7433 0.5px, transparent 0.5px), radial-gradient(circle at 80% 70%, #725b1d 0.5px, transparent 0.5px); background-size: 48px 48px;"></div><span class="hidden lg:block absolute top-28 left-8 font-body italic text-sm tracking-widest text-primary/30 -rotate-3">Codex Botanicus • Anno Domini</span><span class="hidden lg:block absolute top-[620px] right-8 font-body italic text-sm tracking-widest text-primary/30 rotate-2">Oleum olivarum &amp; cinis fagi</span><span class="hidden lg:block absolute top-[1280px] left-10 font-body italic text-sm tracking-widest text-primary/30 -rotate-2">Aqua pura &amp; herbae officinales</span><span class="hidden lg:block absolute bottom-44 right-10 font-body italic text-sm tracking-widest text-primary/30 rotate-1">Saponificatio Frigida &lt; XL°C</span></div>
+<div class="relative z-10 flex flex-col w-full">
+<!-- 1. Intestazione Editoriale in stile Codice Miniato -->
+<section class="w-full max-w-7xl mx-auto px-6 lg:px-12 pt-12 pb-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+<div class="lg:col-span-7 space-y-4">
+<div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded bg-secondary-container/90 text-on-secondary-fixed-variant border border-primary-container/60 shadow-sm">
+<span class="text-primary text-sm">✦</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest">ANTICHE RADICI, ANTICHE TRADIZIONI • SPEZIERIA MEDIEVALE</span>
+<span class="text-primary text-sm">✦</span>
+</div>
+<h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-wide text-on-surface leading-tight"><span class="relative inline-flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 mr-2.5 align-middle font-display text-3xl sm:text-4xl font-bold text-primary bg-surface-container-low rounded" style="border: 2px solid #8d7433; box-shadow: inset 0 0 0 3px #faf2ea, inset 0 0 0 4.5px rgba(141, 116, 51, 0.55);"><span class="absolute -top-1 -left-1 text-[8px] text-primary leading-none">✦</span><span class="absolute -bottom-1 -right-1 text-[8px] text-primary leading-none">✦</span>I</span>l Procedimento Base del Metodo a Freddo</h1>
+</div>
+<div class="lg:col-span-5 lg:pb-1">
+<p class="drop-cap font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Scopri come trasformiamo oli vegetali biologici ed estratti botanici puri in saponi solidi cremosi, lavorando lentamente sotto i 40°C secondo l'antica arte speziale e la tradizione della liscivia di cenere.
+        </p>
+</div>
+</div>
+<div class="ornament-divider mt-8">
+<span class="text-sm font-label tracking-widest uppercase text-primary">❦ Codex Saponaria ❦</span>
+</div>
+</section>
+<!-- 2. Sezione Video Player Principale -->
+<section class="w-full max-w-7xl mx-auto px-6 lg:px-12 pb-16">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+<!-- Video Player 16:9 (8 colonne) -->
+<div class="lg:col-span-8 flex flex-col">
+<div class="relative w-full aspect-video rounded-lg overflow-hidden bg-inverse-surface group codex-frame" id="video-player-container">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Warm sunlit artisanal soapmaking laboratory table with a ceramic bowl of creamy golden-ivory cold-process soap batter, olive oil glass carafe, raw shea butter, dried lavender buds, and wooden spoons on a rustic linen cloth, soft natural morning window light, earthy plum and amber tones, editorial photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALvycGQ5XG0HmTMk_RJ9AChbiIrXlDetQ8olCtz-pZS8vfvR5rZ-1s50IPeMFx2Rv6UBOuXRmUzaSr21GmEO-KldUowCvQYeW1tUz9wHgkxve-FAI9UX5zqgzlDpBeacEbcmMCQVeeXqAwhZxk5SBe2STldWt959KutQu_bNQbqdLvRHyTQco60x9tVqaMKulq2ekBLg7Gesvr4_FmNC63UTGfdbWKB2EiGN2csA">
+<!-- Gradient scrim per leggibilità controlli -->
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-inverse-surface/20 to-inverse-surface/30"></div>
+<!-- Top Bar: Badge Durata & Qualità -->
+<div class="absolute top-5 left-5 right-5 flex items-center justify-between">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded bg-surface/90 backdrop-blur-md text-on-surface shadow-sm border border-primary-container/60">
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">videocam</span>
+<span class="font-label-md text-label-md">04:35 • HD</span>
+</div>
+<div class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-primary-container/95 backdrop-blur-md text-on-primary shadow-sm border border-primary-fixed/40">
+<span class="font-label-sm text-label-sm uppercase">Arte Speziale &lt; 40°C</span>
+</div>
+</div>
+<!-- Pulsante Play Centrale -->
+<button aria-label="Riproduci video" class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-20 h-20 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-xl hover:bg-primary hover:scale-110 transition-all duration-300 cursor-pointer border-2 border-primary-fixed/60" id="main-play-btn" type="button">
+<span class="material-symbols-outlined text-[40px] ml-1" id="main-play-icon" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+<!-- Bottom Controls -->
+<div class="absolute bottom-0 left-0 right-0 p-5 space-y-3">
+<!-- Barra di avanzamento -->
+<div class="w-full h-2 rounded-full bg-surface/30 overflow-hidden cursor-pointer" id="progress-track">
+<div class="h-full w-1/4 rounded-full bg-gradient-to-r from-primary-fixed to-primary-container transition-all duration-500" id="progress-fill"></div>
+</div>
+<!-- Controlli Play, Timestamp, Volume, Fullscreen -->
+<div class="flex items-center justify-between text-inverse-on-surface">
+<div class="flex items-center gap-4">
+<button aria-label="Play o Pausa" class="hover:text-primary-fixed transition-colors cursor-pointer flex items-center" id="bar-play-btn" type="button">
+<span class="material-symbols-outlined text-[24px]" id="bar-play-icon" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+<span class="font-label-md text-label-md" id="current-time-display">00:00 / 04:35</span>
+<span class="hidden sm:inline-block font-body-sm text-body-sm text-inverse-on-surface/85 truncate max-w-xs" id="active-chapter-label">
+                  1. Preparazione degli Oli &amp; Liscivia
+                </span>
+</div>
+<div class="flex items-center gap-3">
+<button aria-label="Volume" class="hover:text-primary-fixed transition-colors cursor-pointer flex items-center" id="mute-btn" type="button">
+<span class="material-symbols-outlined text-[22px]" id="mute-icon">volume_up</span>
+</button>
+<button aria-label="Schermo intero" class="hover:text-primary-fixed transition-colors cursor-pointer flex items-center" type="button">
+<span class="material-symbols-outlined text-[22px]">fullscreen</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Lista Interattiva Capitoli (4 colonne) -->
+<div class="lg:col-span-4 bg-surface-container-low/95 rounded-lg p-6 flex flex-col justify-between codex-frame">
+<div class="space-y-1.5 mb-4 pb-3 border-b border-primary-container/40">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">CODICE DELLA BOTTEGA</span>
+<h2 class="font-headline text-xl font-bold text-on-surface">4 Fasi Fondamentali</h2>
+</div>
+<div class="flex flex-col gap-3" id="chapters-list">
+<!-- Capitolo 1 (Attivo di default) -->
+<button class="chapter-item w-full text-left p-4 rounded-lg bg-primary-container text-on-primary transition-all duration-200 shadow-sm cursor-pointer border border-primary-fixed/40" data-progress="15%" data-time="00:00" data-title="1. Preparazione degli Oli &amp; Liscivia" type="button">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-md text-label-md px-2.5 py-0.5 rounded bg-surface/20 text-on-primary">00:00</span>
+<span class="material-symbols-outlined text-[18px]">play_circle</span>
+</div>
+<p class="font-label-lg text-label-lg mb-1">1. Preparazione degli Oli &amp; Liscivia</p>
+<p class="font-body-sm text-body-sm opacity-90 line-clamp-2">Olio d'oliva antico, liscivia di cenere purificata e controllo termico</p>
+</button>
+<!-- Capitolo 2 -->
+<button class="chapter-item w-full text-left p-4 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container-high transition-all duration-200 cursor-pointer border border-primary-container/40" data-progress="38%" data-time="01:15" data-title="2. Emulsione e Punto di &quot;Nastro&quot;" type="button">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-md text-label-md px-2.5 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed-variant">01:15</span>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">play_circle</span>
+</div>
+<p class="font-label-lg text-label-lg mb-1">2. Emulsione e Punto di “Nastro”</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Mescolatura lenta a freddo sotto i 40°C fino a ottenere una crema vellutata</p>
+</button>
+<!-- Capitolo 3 -->
+<button class="chapter-item w-full text-left p-4 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container-high transition-all duration-200 cursor-pointer border border-primary-container/40" data-progress="65%" data-time="02:30" data-title="3. Profumazione Botanica &amp; Argille" type="button">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-md text-label-md px-2.5 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed-variant">02:30</span>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">play_circle</span>
+</div>
+<p class="font-label-lg text-label-lg mb-1">3. Profumazione Botanica &amp; Argille</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Inserimento di essenze d'abbazia, fiori di lavanda e miele grezzo</p>
+</button>
+<!-- Capitolo 4 -->
+<button class="chapter-item w-full text-left p-4 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container-high transition-all duration-200 cursor-pointer border border-primary-container/40" data-progress="88%" data-time="03:45" data-title="4. Colata negli Stampi &amp; Stagionatura" type="button">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-md text-label-md px-2.5 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed-variant">03:45</span>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">play_circle</span>
+</div>
+<p class="font-label-lg text-label-lg mb-1">4. Colata negli Stampi &amp; Stagionatura</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Taglio a mano e riposo per 40 giorni su graticci di legno stagionato</p>
+</button>
+</div>
+</div>
+</div>
+</section><div class="w-full max-w-7xl mx-auto px-6 lg:px-12 pb-12"><div class="ornament-divider"><span class="text-sm font-label tracking-widest text-primary">✦ ❦ ✦</span></div></div>
+<!-- 2.5 Sezione Interattiva: Ricette Disponibili & Attrezzi Necessari -->
+<section class="w-full max-w-7xl mx-auto px-6 lg:px-12 pb-20">
+<div class="bg-surface-container-low/95 rounded-lg p-6 sm:p-8 lg:p-10 codex-frame">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-6 border-b border-primary-container/40">
+<div class="space-y-1.5">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">ERBARIO &amp; RICETTARIO DI SPEZIERIA • DOSI ANTICHE</span>
+<h2 class="font-headline text-2xl sm:text-3xl font-bold text-on-surface">Ricette Disponibili &amp; Attrezzi Necessari</h2>
+</div>
+<!-- Tab Selettori -->
+<div class="inline-flex p-1.5 rounded-lg bg-surface-container-high border border-primary-container/50 self-start md:self-auto" role="tablist">
+<button aria-selected="true" class="workshop-tab inline-flex items-center gap-2 px-4 py-2.5 rounded text-sm font-label bg-primary-container text-on-primary shadow-sm transition-all cursor-pointer" data-target="tab-ricette" role="tab" type="button">
+<span class="material-symbols-outlined text-[18px]">menu_book</span>
+<span>Ricette Disponibili</span>
+</button>
+<button aria-selected="false" class="workshop-tab inline-flex items-center gap-2 px-4 py-2.5 rounded text-sm font-label text-on-surface-variant hover:text-on-surface transition-all cursor-pointer" data-target="tab-attrezzi" role="tab" type="button">
+<span class="material-symbols-outlined text-[18px]">handyman</span>
+<span>Attrezzi Necessari</span>
+</button>
+</div>
+</div>
+<!-- Pannello 1: Ricette Disponibili -->
+<div class="workshop-panel pt-8" id="tab-ricette">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Lista Ricette (5 colonne) -->
+<div class="lg:col-span-5 flex flex-col gap-3">
+<button class="recipe-btn w-full text-left p-4 rounded-lg bg-primary-container text-on-primary shadow-sm transition-all cursor-pointer border border-primary-fixed/40" data-recipe="lavanda" type="button">
+<div class="flex items-center justify-between mb-1">
+<span class="font-headline text-lg font-bold">Sapone alla Lavanda d'Abbazia</span>
+<span class="material-symbols-outlined text-[20px]">spa</span>
+</div>
+<p class="text-sm opacity-90">Lenitivo e rilassante, con fiori essiccati e olio d'oliva antico.</p>
+</button>
+<button class="recipe-btn w-full text-left p-4 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container-high transition-all cursor-pointer border border-primary-container/40" data-recipe="miele" type="button">
+<div class="flex items-center justify-between mb-1">
+<span class="font-headline text-lg font-bold">Sapone al Miele e Cannella</span>
+<span class="material-symbols-outlined text-[20px] text-primary">local_florist</span>
+</div>
+<p class="text-sm text-on-surface-variant">Caldo, nutriente e speziato per la stagione fredda.</p>
+</button>
+<button class="recipe-btn w-full text-left p-4 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container-high transition-all cursor-pointer border border-primary-container/40" data-recipe="avena" type="button">
+<div class="flex items-center justify-between mb-1">
+<span class="font-headline text-lg font-bold">Sapone d'Avena e Cacao</span>
+<span class="material-symbols-outlined text-[20px] text-tertiary">grain</span>
+</div>
+<p class="text-sm text-on-surface-variant">Delicato esfoliante naturale per pelli sensibili.</p>
+</button>
+</div>
+<!-- Dettaglio Ingredienti & Dosi Cliccabili (7 colonne) -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-lg p-6 sm:p-8 codex-card">
+<div class="flex flex-wrap items-center justify-between gap-2 mb-5 pb-4 border-b border-primary-container/30">
+<div>
+<span class="text-xs font-label uppercase tracking-wider text-primary">DOSI D'ANTICA SPEZIERIA (1 KG • LISCIVIA DI CENERE)</span>
+<h3 class="font-headline text-xl font-bold text-on-surface" id="recipe-title">Sapone alla Lavanda d'Abbazia</h3>
+</div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-tertiary-fixed text-on-tertiary-fixed-variant text-xs font-label border border-tertiary/30" id="recipe-aging"><span class="material-symbols-outlined text-[15px]">schedule</span>Stagionatura: 40 giorni</span>
+</div>
+<p class="text-sm text-on-surface-variant mb-4 italic">Clicca sugli ingredienti per spuntarli mentre li prepari sul banco da lavoro:</p>
+<ul class="space-y-2.5" id="recipe-ingredients-list"><li class="flex items-center justify-between gap-3 p-3 rounded bg-surface-container-low/70 hover:bg-surface-container transition-colors cursor-pointer select-none border border-primary-container/30"><div class="flex items-center gap-3"><span class="ing-check material-symbols-outlined text-[20px] text-outline">radio_button_unchecked</span><span class="ing-name text-base font-medium text-on-surface">Olio Extravergine d'Oliva</span></div><span class="text-xs font-label px-2.5 py-1 rounded bg-surface-container-lowest text-primary border border-primary-container/40">500 g</span></li><li class="flex items-center justify-between gap-3 p-3 rounded bg-surface-container-low/70 hover:bg-surface-container transition-colors cursor-pointer select-none border border-primary-container/30"><div class="flex items-center gap-3"><span class="ing-check material-symbols-outlined text-[20px] text-outline">radio_button_unchecked</span><span class="ing-name text-base font-medium text-on-surface">Olio di Cocco Biologico</span></div><span class="text-xs font-label px-2.5 py-1 rounded bg-surface-container-lowest text-primary border border-primary-container/40">200 g</span></li><li class="flex items-center justify-between gap-3 p-3 rounded bg-surface-container-low/70 hover:bg-surface-container transition-colors cursor-pointer select-none border border-primary-container/30"><div class="flex items-center gap-3"><span class="ing-check material-symbols-outlined text-[20px] text-outline">radio_button_unchecked</span><span class="ing-name text-base font-medium text-on-surface">Burro di Karité Grezzo</span></div><span class="text-xs font-label px-2.5 py-1 rounded bg-surface-container-lowest text-primary border border-primary-container/40">100 g</span></li><li class="flex items-center justify-between gap-3 p-3 rounded bg-surface-container-low/70 hover:bg-surface-container transition-colors cursor-pointer select-none border border-primary-container/30"><div class="flex items-center gap-3"><span class="ing-check material-symbols-outlined text-[20px] text-outline">radio_button_unchecked</span><span class="ing-name text-base font-medium text-on-surface">Acqua Distillata (o Infuso di Lavanda)</span></div><span class="text-xs font-label px-2.5 py-1 rounded bg-surface-container-lowest text-primary border border-primary-container/40">240 g</span></li><li class="flex items-center justify-between gap-3 p-3 rounded bg-surface-container-low/70 hover:bg-surface-container transition-colors cursor-pointer select-none border border-primary-container/30"><div class="flex items-center gap-3"><span class="ing-check material-symbols-outlined text-[20px] text-outline">radio_button_unchecked</span><span class="ing-name text-base font-medium text-on-surface">Liscivia di Cenere / Soda Purificata</span></div><span class="text-xs font-label px-2.5 py-1 rounded bg-surface-container-lowest text-primary border border-primary-container/40">110 g</span></li><li class="flex items-center justify-between gap-3 p-3 rounded bg-surface-container-low/70 hover:bg-surface-container transition-colors cursor-pointer select-none border border-primary-container/30"><div class="flex items-center gap-3"><span class="ing-check material-symbols-outlined text-[20px] text-outline">radio_button_unchecked</span><span class="ing-name text-base font-medium text-on-surface">Olio Essenziale di Lavanda &amp; Fiori Secchi</span></div><span class="text-xs font-label px-2.5 py-1 rounded bg-surface-container-lowest text-primary border border-primary-container/40">20 ml + 15 g</span></li></ul>
+</div>
+</div>
+</div>
+<!-- Pannello 2: Attrezzi Necessari -->
+<div class="workshop-panel hidden pt-8" id="tab-attrezzi">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+<p class="text-base text-on-surface-variant italic">Spunta gli strumenti della tradizione prima di iniziare la lavorazione a freddo:</p>
+<span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded bg-secondary-container text-on-secondary-fixed-variant text-xs font-label border border-primary-container/40" id="tools-counter">
+            0 / 5 attrezzi pronti
+          </span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" id="tools-checklist">
+<label class="tool-item flex items-start gap-3.5 p-4 rounded-lg bg-surface-container-lowest border border-primary-container/40 hover:border-primary-container transition-all cursor-pointer select-none">
+<input class="tool-checkbox mt-1 h-5 w-5 rounded border-outline text-primary-container focus:ring-primary-container cursor-pointer" type="checkbox">
+<div>
+<p class="font-headline font-bold text-on-surface">Paiolo in rame o acciaio</p>
+<p class="text-sm text-on-surface-variant mt-0.5">Capiente (min. 3 litri), per fondere dolcemente burri e oli.</p>
+</div>
+</label>
+<label class="tool-item flex items-start gap-3.5 p-4 rounded-lg bg-surface-container-lowest border border-primary-container/40 hover:border-primary-container transition-all cursor-pointer select-none">
+<input class="tool-checkbox mt-1 h-5 w-5 rounded border-outline text-primary-container focus:ring-primary-container cursor-pointer" type="checkbox">
+<div>
+<p class="font-headline font-bold text-on-surface">Cucchiaio di legno</p>
+<p class="text-sm text-on-surface-variant mt-0.5">Lungo e robusto, per mescolare lentamente fino al punto di nastro.</p>
+</div>
+</label>
+<label class="tool-item flex items-start gap-3.5 p-4 rounded-lg bg-surface-container-lowest border border-primary-container/40 hover:border-primary-container transition-all cursor-pointer select-none">
+<input class="tool-checkbox mt-1 h-5 w-5 rounded border-outline text-primary-container focus:ring-primary-container cursor-pointer" type="checkbox">
+<div>
+<p class="font-headline font-bold text-on-surface">Stampi in legno foderati</p>
+<p class="text-sm text-on-surface-variant mt-0.5">Rivestiti con carta da forno per sformare facilmente i panetti.</p>
+</div>
+</label>
+<label class="tool-item flex items-start gap-3.5 p-4 rounded-lg bg-surface-container-lowest border border-primary-container/40 hover:border-primary-container transition-all cursor-pointer select-none">
+<input class="tool-checkbox mt-1 h-5 w-5 rounded border-outline text-primary-container focus:ring-primary-container cursor-pointer" type="checkbox">
+<div>
+<p class="font-headline font-bold text-on-surface">Termometro da bottega</p>
+<p class="text-sm text-on-surface-variant mt-0.5">Indispensabile per mantenere la lavorazione sotto i 40°C.</p>
+</div>
+</label>
+<label class="tool-item flex items-start gap-3.5 p-4 rounded-lg bg-surface-container-lowest border border-primary-container/40 hover:border-primary-container transition-all cursor-pointer select-none">
+<input class="tool-checkbox mt-1 h-5 w-5 rounded border-outline text-primary-container focus:ring-primary-container cursor-pointer" type="checkbox">
+<div>
+<p class="font-headline font-bold text-on-surface">Bilancia di precisione</p>
+<p class="text-sm text-on-surface-variant mt-0.5">Per dosare al grammo oli vegetali, acqua e liscivia.</p>
+</div>
+</label>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. Sezione "I Vantaggi della Lavorazione a Freddo" -->
+<div class="w-full max-w-7xl mx-auto px-6 lg:px-12 pb-12"><div class="ornament-divider"><span class="text-sm font-label tracking-widest text-primary">✦ ❦ ✦</span></div></div><section class="w-full bg-surface-container-low/90 py-16 border-y-2 border-primary-container/40">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+<div class="space-y-2">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-tertiary">PERCHÉ SCEGLIERE IL METODO A FREDDO</span>
+<h2 class="font-headline text-2xl sm:text-3xl font-bold text-on-surface">I Vantaggi della Lavorazione a Freddo</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md italic">
+          Un processo lento e rispettoso che trasforma ogni panetto in un trattamento di bellezza quotidiano.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest rounded-lg p-8 transition-shadow duration-300 flex flex-col gap-5 codex-card">
+<div class="w-12 h-12 rounded-lg bg-secondary-container text-on-secondary-fixed-variant flex items-center justify-center border border-primary-container/40">
+<span class="material-symbols-outlined text-[26px]">water_drop</span>
+</div>
+<div class="space-y-2">
+<h3 class="font-headline text-xl font-bold text-on-surface">Glicerina 100% Naturale</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Trattenuta naturalmente nel panetto durante la reazione di saponificazione per idratare e proteggere la pelle.
+            </p>
+</div>
+<div class="mt-auto pt-2 flex items-center gap-2 text-primary">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-label-md text-label-md">Idratazione profonda</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest rounded-lg p-8 transition-shadow duration-300 flex flex-col gap-5 codex-card">
+<div class="w-12 h-12 rounded-lg bg-secondary-container text-on-secondary-fixed-variant flex items-center justify-center border border-primary-container/40">
+<span class="material-symbols-outlined text-[26px]">thermostat</span>
+</div>
+<div class="space-y-2">
+<h3 class="font-headline text-xl font-bold text-on-surface">Temperatura &lt; 40°C</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Nessuna cottura ad alte temperature: vitamine, antiossidanti e principi attivi botanici restano intatti.
+            </p>
+</div>
+<div class="mt-auto pt-2 flex items-center gap-2 text-primary">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-label-md text-label-md">Principi attivi puri</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest rounded-lg p-8 transition-shadow duration-300 flex flex-col gap-5 codex-card">
+<div class="w-12 h-12 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed-variant flex items-center justify-center border border-tertiary/30">
+<span class="material-symbols-outlined text-[26px]">eco</span>
+</div>
+<div class="space-y-2">
+<h3 class="font-headline text-xl font-bold text-on-surface">Zero Scarti &amp; Plastic-Free</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              L'acqua evapora naturalmente durante i 40 giorni di stagionatura e il nostro imballaggio è 100% compostabile.
+            </p>
+</div>
+<div class="mt-auto pt-2 flex items-center gap-2 text-primary">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-label-md text-label-md">Impatto zero</span>
+</div>
+</div>
+</div>
+</div>
+</section><div class="w-full max-w-7xl mx-auto px-6 lg:px-12 pt-12"><div class="ornament-divider"><span class="text-sm font-label tracking-widest text-primary">✦ ❦ ✦</span></div></div>
+<!-- 4. Banner CTA Finale -->
+<section class="w-full max-w-7xl mx-auto px-6 lg:px-12 py-20">
+<div class="relative overflow-hidden rounded-lg bg-surface-container p-10 lg:p-14 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 codex-frame">
+<div class="space-y-3 max-w-2xl relative z-10">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">DAL LABORATORIO ALLA TUA PELLE</span>
+<h2 class="font-headline text-2xl sm:text-3xl font-bold text-on-surface">
+          Vuoi provare sulla tua pelle il risultato di questo processo?
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Esplora la nostra collezione di saponi solidi artigianali stagionati 40 giorni, formulati con oli biologici ed essenze botaniche.
+        </p>
+</div>
+<div class="relative z-10 shrink-0">
+<a class="inline-flex items-center gap-3 px-7 py-4 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg shadow-md hover:bg-primary hover:shadow-lg transition-all duration-300 border border-primary-fixed/50" data-path="catalogo" href="#catalogo">
+<span>Esplora il Catalogo Saponi</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<script>
+    (function () {
+      const mainPlayBtn = document.getElementById('main-play-btn');
+      const mainPlayIcon = document.getElementById('main-play-icon');
+      const barPlayBtn = document.getElementById('bar-play-btn');
+      const barPlayIcon = document.getElementById('bar-play-icon');
+      const muteBtn = document.getElementById('mute-btn');
+      const muteIcon = document.getElementById('mute-icon');
+      const progressFill = document.getElementById('progress-fill');
+      const timeDisplay = document.getElementById('current-time-display');
+      const activeChapterLabel = document.getElementById('active-chapter-label');
+      const chapterItems = document.querySelectorAll('.chapter-item');
+
+      let isPlaying = false;
+      let isMuted = false;
+
+      function togglePlay() {
+        isPlaying = !isPlaying;
+        const iconName = isPlaying ? 'pause' : 'play_arrow';
+        mainPlayIcon.textContent = iconName;
+        barPlayIcon.textContent = iconName;
+      }
+
+      mainPlayBtn.addEventListener('click', togglePlay);
+      barPlayBtn.addEventListener('click', togglePlay);
+
+      muteBtn.addEventListener('click', function () {
+        isMuted = !isMuted;
+        muteIcon.textContent = isMuted ? 'volume_off' : 'volume_up';
+      });
+
+      chapterItems.forEach(function (item) {
+        item.addEventListener('click', function () {
+          chapterItems.forEach(function (el) {
+            el.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-sm', 'border-primary-fixed/40');
+            el.classList.add('bg-surface-container-lowest', 'text-on-surface', 'hover:bg-surface-container-high', 'border-primary-container/40');
+            const badge = el.querySelector('span:first-child');
+            if (badge) {
+              badge.classList.remove('bg-surface/20', 'text-on-primary');
+              badge.classList.add('bg-tertiary-fixed', 'text-on-tertiary-fixed-variant');
+            }
+          });
+
+          item.classList.remove('bg-surface-container-lowest', 'text-on-surface', 'hover:bg-surface-container-high', 'border-primary-container/40');
+          item.classList.add('bg-primary-container', 'text-on-primary', 'shadow-sm', 'border-primary-fixed/40');
+          const activeBadge = item.querySelector('span:first-child');
+          if (activeBadge) {
+            activeBadge.classList.remove('bg-tertiary-fixed', 'text-on-tertiary-fixed-variant');
+            activeBadge.classList.add('bg-surface/20', 'text-on-primary');
+          }
+
+          const time = item.getAttribute('data-time');
+          const progress = item.getAttribute('data-progress');
+          const title = item.getAttribute('data-title');
+
+          progressFill.style.width = progress;
+          timeDisplay.textContent = time + ' / 04:35';
+          activeChapterLabel.textContent = title;
+
+          if (!isPlaying) {
+            togglePlay();
+          }
+        });
+      });
+
+      // --- Logica Tab Ricette & Attrezzi ---
+      const workshopTabs = document.querySelectorAll('.workshop-tab');
+      const workshopPanels = document.querySelectorAll('.workshop-panel');
+
+      workshopTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          const targetId = tab.getAttribute('data-target');
+          workshopTabs.forEach(function (t) {
+            t.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-sm');
+            t.classList.add('text-on-surface-variant', 'hover:text-on-surface');
+            t.setAttribute('aria-selected', 'false');
+          });
+          tab.classList.remove('text-on-surface-variant', 'hover:text-on-surface');
+          tab.classList.add('bg-primary-container', 'text-on-primary', 'shadow-sm');
+          tab.setAttribute('aria-selected', 'true');
+
+          workshopPanels.forEach(function (panel) {
+            if (panel.id === targetId) {
+              panel.classList.remove('hidden');
+            } else {
+              panel.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // --- Dati Ricette & Ingredienti Cliccabili ---
+      const recipesData = {
+        lavanda: {
+          title: "Sapone alla Lavanda d'Abbazia",
+          aging: "Stagionatura: 40 giorni",
+          ingredients: [
+            { name: "Olio Extravergine d'Oliva", dose: "500 g" },
+            { name: "Olio di Cocco Biologico", dose: "200 g" },
+            { name: "Burro di Karité Grezzo", dose: "100 g" },
+            { name: "Acqua Distillata (o Infuso di Lavanda)", dose: "240 g" },
+            { name: "Liscivia di Cenere / Soda Purificata", dose: "110 g" },
+            { name: "Olio Essenziale di Lavanda & Fiori Secchi", dose: "20 ml + 15 g" }
+          ]
+        },
+        miele: {
+          title: "Sapone al Miele e Cannella",
+          aging: "Stagionatura: 45 giorni",
+          ingredients: [
+            { name: "Olio Extravergine d'Oliva", dose: "450 g" },
+            { name: "Olio di Mandorle Dolci", dose: "150 g" },
+            { name: "Olio di Cocco Biologico", dose: "200 g" },
+            { name: "Acqua Distillata", dose: "235 g" },
+            { name: "Liscivia di Cenere / Soda Purificata", dose: "108 g" },
+            { name: "Miele Grezzo di Castagno & Cannella in Polvere", dose: "30 g + 10 g" }
+          ]
+        },
+        avena: {
+          title: "Sapone d'Avena e Cacao",
+          aging: "Stagionatura: 40 giorni",
+          ingredients: [
+            { name: "Olio Extravergine d'Oliva", dose: "480 g" },
+            { name: "Burro di Cacao Grezzo", dose: "140 g" },
+            { name: "Olio di Cocco Biologico", dose: "180 g" },
+            { name: "Latte d'Avena Naturale (freddo)", dose: "240 g" },
+            { name: "Liscivia di Cenere / Soda Purificata", dose: "106 g" },
+            { name: "Fiocchi d'Avena Macinati & Cacao Amaro", dose: "25 g + 10 g" }
+          ]
+        }
+      };
+
+      const recipeBtns = document.querySelectorAll('.recipe-btn');
+      const recipeTitleEl = document.getElementById('recipe-title');
+      const recipeAgingEl = document.getElementById('recipe-aging');
+      const recipeListEl = document.getElementById('recipe-ingredients-list');
+
+      function renderRecipe(key) {
+        const data = recipesData[key];
+        if (!data) return;
+        recipeTitleEl.textContent = data.title;
+        recipeAgingEl.innerHTML = '<span class="material-symbols-outlined text-[15px]">schedule</span>' + data.aging;
+        recipeListEl.innerHTML = '';
+
+        data.ingredients.forEach(function (ing) {
+          const li = document.createElement('li');
+          li.className = 'flex items-center justify-between gap-3 p-3 rounded bg-surface-container-low/70 hover:bg-surface-container transition-colors cursor-pointer select-none border border-primary-container/30';
+          li.innerHTML =
+            '<div class="flex items-center gap-3">' +
+              '<span class="ing-check material-symbols-outlined text-[20px] text-outline">radio_button_unchecked</span>' +
+              '<span class="ing-name text-base font-medium text-on-surface">' + ing.name + '</span>' +
+            '</div>' +
+            '<span class="text-xs font-label px-2.5 py-1 rounded bg-surface-container-lowest text-primary border border-primary-container/40">' + ing.dose + '</span>';
+
+          li.addEventListener('click', function () {
+            const icon = li.querySelector('.ing-check');
+            const nameSpan = li.querySelector('.ing-name');
+            const isChecked = icon.textContent === 'check_circle';
+            if (isChecked) {
+              icon.textContent = 'radio_button_unchecked';
+              icon.classList.remove('text-primary-container');
+              icon.classList.add('text-outline');
+              nameSpan.classList.remove('line-through', 'opacity-60');
+            } else {
+              icon.textContent = 'check_circle';
+              icon.classList.remove('text-outline');
+              icon.classList.add('text-primary-container');
+              nameSpan.classList.add('line-through', 'opacity-60');
+            }
+          });
+          recipeListEl.appendChild(li);
+        });
+      }
+
+      recipeBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          recipeBtns.forEach(function (b) {
+            b.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-sm', 'border-primary-fixed/40');
+            b.classList.add('bg-surface-container-lowest', 'text-on-surface', 'hover:bg-surface-container-high', 'border-primary-container/40');
+            const desc = b.querySelector('p');
+            if (desc) {
+              desc.classList.remove('opacity-90');
+              desc.classList.add('text-on-surface-variant');
+            }
+          });
+          btn.classList.remove('bg-surface-container-lowest', 'text-on-surface', 'hover:bg-surface-container-high', 'border-primary-container/40');
+          btn.classList.add('bg-primary-container', 'text-on-primary', 'shadow-sm', 'border-primary-fixed/40');
+          const activeDesc = btn.querySelector('p');
+          if (activeDesc) {
+            activeDesc.classList.remove('text-on-surface-variant');
+            activeDesc.classList.add('opacity-90');
+          }
+          renderRecipe(btn.getAttribute('data-recipe'));
+        });
+      });
+
+      renderRecipe('lavanda');
+
+      // --- Contatore Attrezzi Spuntabili ---
+      const toolCheckboxes = document.querySelectorAll('.tool-checkbox');
+      const toolsCounter = document.getElementById('tools-counter');
+
+      function updateToolsCounter() {
+        const total = toolCheckboxes.length;
+        const checked = Array.from(toolCheckboxes).filter(function (cb) { return cb.checked; }).length;
+        toolsCounter.textContent = checked + ' / ' + total + ' attrezzi pronti';
+      }
+
+      toolCheckboxes.forEach(function (cb) {
+        cb.addEventListener('change', function () {
+          const card = cb.closest('.tool-item');
+          if (cb.checked) {
+            card.classList.add('bg-tertiary-fixed/30', 'border-primary-container');
+          } else {
+            card.classList.remove('bg-tertiary-fixed/30', 'border-primary-container');
+          }
+          updateToolsCounter();
+        });
+      });
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-low py-16 border-t-2 border-primary-container/50"><div class="max-w-7xl mx-auto px-6 lg:px-12 grid grid-cols-1 md:grid-cols-4 gap-10"><div class="space-y-4"><div class="flex items-center gap-2"><span class="font-headline text-xl font-bold tracking-wider uppercase text-on-surface">Terra Sapone</span></div><p class="text-base text-on-surface-variant leading-relaxed">Saponi solidi naturali lavorati a freddo con ingredienti botanici puri. 100% plastic-free, rispettosi della pelle e della terra.</p><div class="inline-flex items-center gap-2 px-3 py-1.5 rounded bg-primary-fixed text-on-primary-fixed text-xs font-label border border-primary-container/40"><span class="material-symbols-outlined text-[16px]">eco</span>100% Plastic-Free</div></div><div class="space-y-3"><h3 class="font-headline text-sm font-bold uppercase tracking-wider text-on-surface">Link Rapidi</h3><ul class="space-y-2 text-base text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="home" href="#home">Home</a></li><li><a class="hover:text-primary transition-colors" data-path="catalogo" href="#catalogo">Catalogo Saponi</a></li><li><a class="hover:text-primary transition-colors" data-path="la-nostra-storia" href="#storia">La Nostra Storia</a></li><li><a class="hover:text-primary transition-colors" data-path="ricette-antiche" href="#ricette">Ricette Antiche</a></li><li><a class="hover:text-primary transition-colors" data-path="carrello" href="#carrello">Carrello</a></li></ul></div><div class="space-y-3"><h3 class="font-headline text-sm font-bold uppercase tracking-wider text-on-surface">Valori</h3><ul class="space-y-2 text-base text-on-surface-variant"><li class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px] text-primary">spa</span>Saponificazione a freddo</li><li class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px] text-primary">recycling</span>Packaging compostabile</li><li class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px] text-primary">cruelty_free</span>Cruelty-free &amp; Vegan</li></ul></div><div class="space-y-3"><h3 class="font-headline text-sm font-bold uppercase tracking-wider text-on-surface">Newsletter</h3><p class="text-base text-on-surface-variant">Ricevi storie botaniche e novità sulle nostre edizioni stagionali.</p><form class="flex gap-2"><input class="w-full px-4 py-2.5 rounded bg-surface-container-lowest border border-primary-container/50 text-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:border-primary" placeholder="La tua email" type="email"><button class="px-4 py-2.5 rounded bg-primary-container text-on-primary text-xs font-label uppercase tracking-wider hover:bg-primary transition-colors" type="submit">Iscriviti</button></form></div></div><div class="max-w-7xl mx-auto px-6 lg:px-12 mt-12 pt-8 border-t border-primary-container/30 text-center text-sm text-on-surface-variant font-label tracking-wider">✦ © 2025 Terra Sapone. Tutti i diritti riservati. ✦</div></footer>
+
+
+</body></html>

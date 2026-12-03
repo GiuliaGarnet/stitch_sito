@@ -1,0 +1,499 @@
+<!DOCTYPE html><html lang="it"><head></head><body class="font-body text-on-surface relative min-h-screen" style="background-color: rgb(247, 240, 223); background-image: radial-gradient(at 18% 22%, rgba(255, 248, 242, 0.75) 0%, transparent 60%), radial-gradient(at 82% 78%, rgba(213, 197, 161, 0.25) 0%, transparent 65%), linear-gradient(rgb(255, 248, 242) 0%, rgb(247, 240, 223) 55%, rgb(240, 228, 202) 100%);"><svg class="inline-defs-container" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden"></svg><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}
+.medieval-card {
+  position: relative;
+  background: linear-gradient(180deg, rgba(255, 248, 242, 0.96) 0%, rgba(244, 237, 228, 0.96) 100%);
+  border: 2px solid #8d7433;
+  box-shadow: inset 0 0 0 3px rgba(255, 248, 242, 0.85), inset 0 0 0 4px rgba(141, 116, 51, 0.45), 0 6px 20px rgba(37, 26, 0, 0.08);
+}
+.medieval-corner {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-color: #725b1d;
+  pointer-events: none;
+}
+.medieval-corner-tl { top: 6px; left: 6px; border-top: 2px solid #8d7433; border-left: 2px solid #8d7433; }
+.medieval-corner-tr { top: 6px; right: 6px; border-top: 2px solid #8d7433; border-right: 2px solid #8d7433; }
+.medieval-corner-bl { bottom: 6px; left: 6px; border-bottom: 2px solid #8d7433; border-left: 2px solid #8d7433; }
+.medieval-corner-br { bottom: 6px; right: 6px; border-bottom: 2px solid #8d7433; border-right: 2px solid #8d7433; }
+.medieval-plaque-btn {
+  background: linear-gradient(180deg, #8d7433 0%, #725b1d 55%, #594404 100%);
+  border: 2px solid #e2c37a;
+  box-shadow: inset 0 1px 0 rgba(255, 223, 148, 0.45), 0 4px 14px rgba(37, 26, 0, 0.28);
+}
+.medieval-plaque-btn:hover {
+  background: linear-gradient(180deg, #9c823c 0%, #7f6622 55%, #664e07 100%);
+}
+</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-background": "#1e1b16",
+          "primary-fixed-dim": "#e2c37a",
+          "surface-dim": "#e0d9d0",
+          "error-container": "#ffdad6",
+          "on-surface": "#1e1b16",
+          "secondary-container": "#efdeb9",
+          "on-tertiary-fixed": "#0b2009",
+          "surface": "#fff8f2",
+          "primary": "#725b1d",
+          "outline-variant": "#cfc5b4",
+          "outline": "#7e7667",
+          "tertiary-fixed-dim": "#b3ceaa",
+          "secondary-fixed": "#f2e1bc",
+          "on-surface-variant": "#4c4639",
+          "surface-container-low": "#faf2ea",
+          "on-tertiary-fixed-variant": "#364d31",
+          "on-tertiary-container": "#f8fff0",
+          "surface-bright": "#fff8f2",
+          "on-secondary": "#ffffff",
+          "inverse-surface": "#33302a",
+          "tertiary-container": "#637b5c",
+          "surface-container-lowest": "#ffffff",
+          "on-error": "#ffffff",
+          "on-secondary-container": "#6e6144",
+          "on-primary-fixed": "#251a00",
+          "on-secondary-fixed-variant": "#50462a",
+          "on-error-container": "#93000a",
+          "primary-fixed": "#ffdf94",
+          "secondary-fixed-dim": "#d5c5a1",
+          "surface-variant": "#e9e1d9",
+          "error": "#ba1a1a",
+          "secondary": "#695d40",
+          "surface-tint": "#725b1d",
+          "surface-container-high": "#eee7de",
+          "tertiary": "#4a6245",
+          "surface-container-highest": "#e9e1d9",
+          "on-primary": "#ffffff",
+          "on-primary-fixed-variant": "#594404",
+          "on-secondary-fixed": "#231b04",
+          "inverse-on-surface": "#f7f0e7",
+          "background": "#fff8f2",
+          "on-tertiary": "#ffffff",
+          "inverse-primary": "#e2c37a",
+          "surface-container": "#f4ede4",
+          "tertiary-fixed": "#cfeac5",
+          "on-primary-container": "#080500",
+          "primary-container": "#8d7433"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "fontFamily": {
+          "headline": ["Cinzel", "Cormorant Garamond", "serif"],
+          "display": ["Cinzel", "Cormorant Garamond", "serif"],
+          "body": ["EB Garamond", "serif"],
+          "label": ["EB Garamond", "serif"]
+        }
+      }
+    }
+  }
+</script>
+<!-- Medieval Woodcut / Manuscript Decorative Background Layer -->
+<div aria-hidden="true" class="pointer-events-none fixed inset-0 z-0 overflow-hidden"><svg class="absolute -top-4 -left-10 w-80 h-96 opacity-[0.11]" fill="none" viewBox="0 0 240 320" xmlns="http://www.w3.org/2000/svg" style="opacity: 0.24;"><path d="M118 228c-6 18-10 38-8 56 2-12 6-24 12-34 2 14 4 28 10 40-2-16-2-32 4-46 8 10 14 22 22 32-6-14-12-28-18-42 6-14 8-28 4-42-8-6-20-6-26 4z" fill="#c8a55a" fill-opacity="0.65" stroke="#3d3022" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path><path d="M122 188c0-48-4-96 2-146" stroke="#3d3022" stroke-linecap="round" stroke-width="2"></path><path d="M122 178c-26-8-46-24-58-46 18 2 38 10 56 26" fill="#637b5c" fill-opacity="0.55" stroke="#3d3022" stroke-linejoin="round" stroke-width="1.6"></path><path d="M122 152c28-12 48-28 60-52-20 4-40 14-58 32" fill="#637b5c" fill-opacity="0.55" stroke="#3d3022" stroke-linejoin="round" stroke-width="1.6"></path><path d="M122 124c-24-12-40-28-48-48 16 4 32 14 46 30" fill="#637b5c" fill-opacity="0.5" stroke="#3d3022" stroke-linejoin="round" stroke-width="1.5"></path><path d="M122 98c22-12 36-26 44-44-16 4-30 14-42 28" fill="#637b5c" fill-opacity="0.5" stroke="#3d3022" stroke-linejoin="round" stroke-width="1.5"></path><circle cx="124" cy="36" fill="#e2c37a" fill-opacity="0.7" r="7" stroke="#3d3022" stroke-width="1.5"></circle><circle cx="112" cy="46" fill="#fff8f2" r="4" stroke="#3d3022" stroke-width="1.3"></circle><circle cx="136" cy="46" fill="#fff8f2" r="4" stroke="#3d3022" stroke-width="1.3"></circle></svg><svg class="absolute top-20 -right-8 w-80 h-96 opacity-[0.10]" fill="none" viewBox="0 0 240 320" xmlns="http://www.w3.org/2000/svg" style="opacity: 0.24;"><path d="M112 204c-22 6-30 28-22 48 6 16 14 26 12 44 8-12 12-26 14-38 6 12 14 24 24 32-6-14-10-28-10-42 12-14 14-36-2-46-6-4-12-2-16 2z" fill="#d8ba73" fill-opacity="0.65" stroke="#3d3022" stroke-linejoin="round" stroke-width="1.8"></path><path d="M118 200c-12-34-26-64-36-96 14 16 24 38 32 62" fill="#c8a55a" fill-opacity="0.45" stroke="#3d3022" stroke-linejoin="round" stroke-width="1.5"></path><path d="M120 198c4-40 12-78 24-114-16 18-24 44-28 74" fill="#637b5c" fill-opacity="0.5" stroke="#3d3022" stroke-linejoin="round" stroke-width="1.5"></path><path d="M124 198c20-28 42-52 62-70-20 8-40 24-56 46" fill="#c8a55a" fill-opacity="0.45" stroke="#3d3022" stroke-linejoin="round" stroke-width="1.5"></path><path d="M82 104c-10-16-4-32 10-38 6 12 4 26-10 38z" fill="#637b5c" fill-opacity="0.5" stroke="#3d3022" stroke-width="1.5"></path><path d="M144 84c2-18 14-28 28-26-2 14-12 24-28 26z" fill="#d8ba73" fill-opacity="0.55" stroke="#3d3022" stroke-width="1.5"></path></svg><svg class="absolute bottom-8 left-6 w-72 h-72 opacity-[0.09]" fill="none" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg" style="opacity: 0.24;"><path d="M110 190c0-50-4-100 4-150" stroke="#3d3022" stroke-linecap="round" stroke-width="1.8"></path><path d="M110 156c-28-6-48-22-56-44 20 2 40 12 56 30" fill="#637b5c" fill-opacity="0.5" stroke="#3d3022" stroke-linejoin="round" stroke-width="1.5"></path><path d="M110 132c28-8 46-24 54-46-18 4-38 14-54 32" fill="#637b5c" fill-opacity="0.5" stroke="#3d3022" stroke-linejoin="round" stroke-width="1.5"></path><path d="M110 104c-22-8-38-22-44-40 16 4 32 12 44 26" fill="#8c6d46" fill-opacity="0.35" stroke="#3d3022" stroke-linejoin="round" stroke-width="1.5"></path><path d="M114 40c-6-10 0-22 10-24 8 6 8 18-2 26" fill="#c8a55a" fill-opacity="0.55" stroke="#3d3022" stroke-width="1.5"></path></svg><svg class="absolute bottom-6 right-8 w-72 h-72 opacity-[0.09]" fill="none" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg" style="opacity: 0.24;"><path d="M108 164c-12 12-16 26-10 38 6-8 10-16 14-24 4 10 10 18 18 24-4-12-6-24-4-36" fill="#8c6d46" fill-opacity="0.4" stroke="#3d3022" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path><path d="M112 164c-4-36-2-74 6-112" stroke="#3d3022" stroke-linecap="round" stroke-width="1.8"></path><path d="M110 138c-24-12-40-30-44-52 18 6 34 18 44 36" fill="#637b5c" fill-opacity="0.5" stroke="#3d3022" stroke-linejoin="round" stroke-width="1.5"></path><path d="M112 118c24-14 40-32 44-54-18 6-34 18-44 38" fill="#d8ba73" fill-opacity="0.5" stroke="#3d3022" stroke-linejoin="round" stroke-width="1.5"></path><circle cx="118" cy="46" fill="#c8a55a" fill-opacity="0.6" r="6" stroke="#3d3022" stroke-width="1.4"></circle></svg><svg class="absolute top-[38%] -left-6 w-64 h-80 opacity-[0.13]" fill="none" viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg" style="opacity: 0.24;"><path d="M100 180c-4 18-10 34-18 48 8-8 14-18 18-30 2 14 4 28 10 40-2-14-2-28 4-42 6 10 12 20 18 28-6-14-12-28-16-44" stroke="#3d3022" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path><path d="M100 180V44" stroke="#3d3022" stroke-linecap="round" stroke-width="2"></path><path d="M100 150c-24-10-42-26-50-48 18 4 36 14 50 30" fill="#637b5c" fill-opacity="0.55" stroke="#3d3022" stroke-linejoin="round" stroke-width="1.5"></path><path d="M100 124c24-10 42-26 50-48-18 4-36 14-50 30" fill="#637b5c" fill-opacity="0.55" stroke="#3d3022" stroke-linejoin="round" stroke-width="1.5"></path><path d="M100 94c-20-10-34-24-40-42 16 4 30 14 40 28" fill="#c8a55a" fill-opacity="0.5" stroke="#3d3022" stroke-linejoin="round" stroke-width="1.5"></path><circle cx="100" cy="36" r="9" fill="#e2c37a" fill-opacity="0.7" stroke="#3d3022" stroke-width="1.6"></circle><circle cx="100" cy="36" r="4" fill="#8c6d46" fill-opacity="0.5"></circle></svg><svg class="absolute top-[45%] -right-4 w-64 h-64 opacity-[0.14]" fill="none" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg" style="opacity: 0.24;"><path d="M110 32v144M70 176h80M82 176c0-10 12-16 28-16s28 6 28 16" stroke="#3d3022" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path><path d="M50 66h120" stroke="#3d3022" stroke-linecap="round" stroke-width="2.2"></path><path d="M56 66l-18 44h36L56 66zM164 66l-18 44h36l-18-44z" stroke="#3d3022" stroke-linejoin="round" stroke-width="1.5"></path><path d="M36 110c0 12 10 20 20 20s20-8 20-20H36zM144 110c0 12 10 20 20 20s20-8 20-20h-40z" fill="#c8a55a" fill-opacity="0.55" stroke="#3d3022" stroke-linejoin="round" stroke-width="1.6"></path><circle cx="110" cy="32" r="6" fill="#e2c37a" stroke="#3d3022" stroke-width="1.5"></circle></svg><svg class="absolute top-[14%] left-[22%] w-40 h-40 opacity-[0.12]" fill="none" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg" style="opacity: 0.24;"><path d="M80 18l10 14 17-4-2 17 16 7-11 13 8 15-17 4-1 17-16-6-12 12-10-14-17 4 2-17-16-7 11-13-8-15 17-4 1-17 16 6 12-12z" fill="#8c6d46" fill-opacity="0.55" stroke="#3d3022" stroke-linejoin="round" stroke-width="1.6"></path><circle cx="80" cy="72" r="28" fill="#c8a55a" fill-opacity="0.5" stroke="#3d3022" stroke-width="1.6"></circle><circle cx="80" cy="72" r="20" stroke="#3d3022" stroke-dasharray="3 3" stroke-width="1.2"></circle><path d="M80 58v28M68 72h24" stroke="#3d3022" stroke-linecap="round" stroke-width="1.8"></path></svg><svg class="absolute top-[22%] right-[20%] w-44 h-44 opacity-[0.12]" fill="none" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg" style="opacity: 0.24;"><path d="M20 20h60c-12 12-20 26-20 44 0-18-8-32-20-44z" fill="#c8a55a" fill-opacity="0.45" stroke="#3d3022" stroke-linejoin="round" stroke-width="1.5"></path><path d="M20 20v60c12-12 26-20 44-20-18 0-32-8-44-20z" fill="#637b5c" fill-opacity="0.45" stroke="#3d3022" stroke-linejoin="round" stroke-width="1.5"></path><circle cx="36" cy="36" r="6" fill="#e2c37a" stroke="#3d3022" stroke-width="1.4"></circle></svg><svg class="absolute bottom-[16%] right-[22%] w-52 h-52 opacity-[0.12]" fill="none" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" style="opacity: 0.24;"><path d="M100 156c-6 14-10 26-8 36 4-8 8-16 12-24 4 8 8 16 12 24 2-10-2-22-8-36" stroke="#3d3022" stroke-linecap="round" stroke-width="1.5"></path><path d="M100 156V54" stroke="#3d3022" stroke-linecap="round" stroke-width="1.8"></path><path d="M100 132c-22-8-36-22-42-40 16 4 30 12 42 26" fill="#637b5c" fill-opacity="0.5" stroke="#3d3022" stroke-linejoin="round" stroke-width="1.5"></path><path d="M100 108c22-8 36-22 42-40-16 4-30 12-42 26" fill="#637b5c" fill-opacity="0.5" stroke="#3d3022" stroke-linejoin="round" stroke-width="1.5"></path><path d="M100 54c-10-12-10-26 0-36 10 10 10 24 0 36z" fill="#c8a55a" fill-opacity="0.6" stroke="#3d3022" stroke-width="1.5"></path></svg><svg class="absolute inset-0 w-full h-full opacity-[0.05]" xmlns="http://www.w3.org/2000/svg"><filter id="parchment-grain"><feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"></feTurbulence><feColorMatrix type="saturate" values="0.2"></feColorMatrix></filter><rect width="100%" height="100%" filter="url(#parchment-grain)"></rect></svg><span class="absolute top-[10%] left-[4%] font-body italic text-sm tracking-widest text-[#3d3022] opacity-[0.14] -rotate-3 select-none" style="opacity: 0.26;">Codex Botanicus • Anno Domini</span><span class="absolute top-[28%] right-[3%] font-body italic text-xs tracking-wider text-[#3d3022] opacity-[0.13] rotate-2 select-none" style="opacity: 0.26;">Lavandula officinalis • Saponificatio ad frigidum</span><span class="absolute top-[56%] left-[3%] font-body italic text-xs tracking-widest text-[#3d3022] opacity-[0.13] -rotate-2 select-none" style="opacity: 0.26;">Oleum Olivae Purissimum • VI Septimanae</span><span class="absolute bottom-[12%] right-[4%] font-body italic text-sm tracking-wider text-[#3d3022] opacity-[0.14] rotate-1 select-none" style="opacity: 0.26;">Herbarium Antiquum • Terra Sapone</span></div>
+<header class="fixed top-0 w-full z-50 bg-surface/95 backdrop-blur-xl border-b-2 border-primary-container/70 shadow-[0_2px_10px_rgba(37,26,0,0.08)]"><div class="h-16 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between"><a class="flex items-center gap-3" data-path="home" href="#home"><img alt="Terra Soap Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnchRkcdlTqp1mIyrCpeIr_cd_2LOil1jWo-2DywXgpz72HkgDUvJrIhi_n7oXJ7_Q87irJp2XaO7t7jBrL5SY29pfRnOyNcktJxlEgSHQ-j8goevM3i2gsQcMPxQE3aGWIqH5pll2LavO8lehJ_-euSq60On29RBipzHx2_gVFerXaLIy0yIWSO-zpFTchOJ7YagbiFlrUSboHxfwdkitWBJpnunMjKMrrzW5IA"><span class="text-xl font-headline font-bold tracking-wider text-primary uppercase">Terra Sapone</span></a><nav class="hidden md:flex items-center gap-8" data-active-classes="bg-primary text-on-primary font-semibold rounded px-3 py-1.5"><a class="text-base font-medium text-on-surface-variant hover:text-primary transition-colors" data-path="home" href="#home">Home</a><a class="text-base font-medium text-on-surface-variant hover:text-primary transition-colors" data-path="catalogo" href="#catalogo">Catalogo</a><a class="text-base font-medium text-on-surface-variant hover:text-primary transition-colors" data-path="la-nostra-storia" href="#la-nostra-storia">La Nostra Storia</a><a class="text-base font-medium text-on-surface-variant hover:text-primary transition-colors" data-path="ricette-antiche" href="#ricette-antiche">Ricette Antiche</a></nav><div class="flex items-center gap-4"><a aria-label="Carrello" class="relative p-2 rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-primary transition-colors" data-path="carrello" href="#carrello"><span class="material-symbols-outlined text-[22px]">shopping_bag</span><span class="absolute top-0.5 right-0.5 min-w-[18px] h-[18px] px-1 rounded-full bg-primary-container text-on-primary text-[11px] font-bold flex items-center justify-center">2</span></a><div class="w-8 h-8 rounded-full bg-primary border border-primary-fixed-dim flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 relative z-10"><div class="flex flex-col w-full">
+<section class="w-full max-w-7xl mx-auto px-6 lg:px-12 py-10 lg:py-16">
+<!-- Editorial Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 pb-6 border-b-2 border-primary-container/50">
+<div>
+<span class="font-headline text-xs font-bold uppercase tracking-[0.2em] text-primary-container mb-2 block">Antiche Radici, Antiche Tradizioni • Il Tuo Carrello</span>
+<h1 class="font-headline text-3xl lg:text-4xl font-bold text-primary tracking-wide uppercase"><span class="medieval-card relative inline-flex items-center justify-center w-12 h-12 mr-1.5 rounded-sm font-headline text-4xl font-bold text-primary align-middle select-none" style="background: linear-gradient(135deg, rgb(255, 248, 242) 0%, rgb(239, 222, 185) 100%); border: 2px solid rgb(141, 116, 51); box-shadow: rgb(255, 248, 242) 0px 0px 0px 2px inset, rgb(141, 116, 51) 0px 0px 0px 3px inset, rgba(37, 26, 0, 0.12) 0px 4px 10px;"><span class="medieval-corner medieval-corner-tl"></span><span class="medieval-corner medieval-corner-tr"></span><span class="medieval-corner medieval-corner-bl"></span><span class="medieval-corner medieval-corner-br"></span>C</span>arrello &amp; Checkout</h1>
+</div>
+<a class="inline-flex items-center gap-2 text-base font-semibold text-secondary hover:text-primary transition-colors" data-path="catalogo" href="#catalogo">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+        Continua gli acquisti
+      </a>
+</div>
+<!-- Two-Column Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+<!-- Left Column: Cart Items & Free Shipping Progress -->
+<div class="lg:col-span-7 space-y-6">
+<!-- Free Shipping Progress Bar -->
+<div class="medieval-card rounded-sm p-6">
+<span class="medieval-corner medieval-corner-tl"></span><span class="medieval-corner medieval-corner-tr"></span><span class="medieval-corner medieval-corner-bl"></span><span class="medieval-corner medieval-corner-br"></span>
+<div class="flex items-center justify-between gap-4 mb-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-fixed/70 text-primary flex items-center justify-center shrink-0 border-2 border-primary-container/60">
+<span class="material-symbols-outlined text-[20px]">local_shipping</span>
+</div>
+<p class="text-base font-semibold text-on-surface" id="shipping-message">Ti mancano solo <span class="text-primary font-bold">€9,50</span> per la spedizione gratuita!</p>
+</div>
+<span class="font-headline text-xs font-bold text-primary shrink-0" id="shipping-percent">76%</span>
+</div>
+<div class="w-full h-2.5 bg-surface-container-high rounded-full overflow-hidden border border-primary-container/50">
+<div class="h-full bg-gradient-to-r from-primary via-primary-container to-primary-fixed-dim rounded-full transition-all duration-500 ease-out" id="shipping-progress-bar" style="width: 76%;"></div>
+</div>
+</div>
+<!-- Cart Items List -->
+<div class="space-y-4" id="cart-items-container">
+<!-- Item 1 -->
+<div class="cart-item medieval-card rounded-sm p-6 flex flex-col sm:flex-row items-start sm:items-center gap-5 transition-all duration-300" data-id="lavanda" data-price="9.50" data-qty="2">
+<span class="medieval-corner medieval-corner-tl"></span><span class="medieval-corner medieval-corner-tr"></span><span class="medieval-corner medieval-corner-bl"></span><span class="medieval-corner medieval-corner-br"></span>
+<div class="w-24 h-24 rounded-sm overflow-hidden bg-surface-container border-2 border-primary-container/60 shrink-0 shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Artisanal cold-process natural soap bar infused with dried lavender buds and rolled oats, resting on a warm cream linen cloth with soft morning sunlight, botanical minimalist aesthetic, warm earthy tones, high-resolution product photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBonVaeloIClcfnt1n21sOoLnsXL5eNImGDq3f-pflDkIcmWaJ2N7BnsYOEIgnzWXaUnVqqq5-sSttujiuKObHrWhfUrKc2t5rZNgj9G63vI6UPGdPpBHyZWxu3R7h1Oj2atq7pI2-4Hl_FACf78fvX7OpE63Hxp3zRtDmItFh0hOIr4RZY81cfKGsMs7X5dd_0C9Xl0disCe6SjhOeqxGM5rRgEEQ8DGghhLeM6w">
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-2">
+<div>
+<span class="font-headline text-[11px] font-bold uppercase tracking-widest text-primary-container">Lenitivo • 120g</span>
+<h3 class="font-headline text-xl font-bold text-on-surface truncate">Sapone alla Lavanda</h3>
+<p class="text-sm italic text-on-surface-variant mt-0.5">Saponificazione a freddo • Olio d'oliva bio</p>
+</div>
+<button aria-label="Rimuovi articolo" class="remove-btn p-1.5 rounded text-on-surface-variant hover:text-error hover:bg-error-container/40 transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">delete_outline</span>
+</button>
+</div>
+<div class="flex items-center justify-between mt-4">
+<div class="flex items-center gap-1 bg-surface-container-low border border-primary-container/60 rounded-sm p-1">
+<button aria-label="Diminuisci quantità" class="qty-minus w-8 h-8 rounded-sm flex items-center justify-center text-on-surface hover:bg-surface-container-high transition-colors font-bold" type="button">
+<span class="material-symbols-outlined text-[18px]">remove</span>
+</button>
+<span class="qty-val w-8 text-center text-base font-bold text-on-surface">2</span>
+<button aria-label="Aumenta quantità" class="qty-plus w-8 h-8 rounded-sm flex items-center justify-center text-on-surface hover:bg-surface-container-high transition-colors font-bold" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+<div class="text-right">
+<span class="item-total font-headline text-xl font-bold text-primary">€19,00</span>
+<span class="block text-xs text-on-surface-variant">€9,50 cad.</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="cart-item medieval-card rounded-sm p-6 flex flex-col sm:flex-row items-start sm:items-center gap-5 transition-all duration-300" data-id="argilla" data-price="11.50" data-qty="1">
+<span class="medieval-corner medieval-corner-tl"></span><span class="medieval-corner medieval-corner-tr"></span><span class="medieval-corner medieval-corner-bl"></span><span class="medieval-corner medieval-corner-br"></span>
+<div class="w-24 h-24 rounded-sm overflow-hidden bg-surface-container border-2 border-primary-container/60 shrink-0 shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Handmade green French clay and fresh rosemary natural soap bar with organic swirling textures, placed on a travertine stone surface next to a sprig of rosemary, soft natural daylight, warm cream and sage green palette, editorial product photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzHUgwcKNa9C49Hp23So1YjSTGPwwjSB8xQH5EdqmukhA4MwIFZ_4gcQdbhcSCwQk9WaSq4l6CtMZFSiXL1UCM8A8ehpaGKgRX7dKneYVmKLFL7P6IFpc9RRTIzptMlltK-DgASz5JzdX1FyJCILi6E1ind-8EIV2qIjug6AEY8OuiigkvvH06GjV3oGzF53GT0H8zr_b7L-WJ67Lsey-7oiDMmb_fuE46xEMyMQ">
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-2">
+<div>
+<span class="font-headline text-[11px] font-bold uppercase tracking-widest text-primary-container">Purificante • 120g</span>
+<h3 class="font-headline text-xl font-bold text-on-surface truncate">Sapone Scrub al Caffè</h3>
+<p class="text-sm italic text-on-surface-variant mt-0.5">Saponificazione a freddo • Argilla francese</p>
+</div>
+<button aria-label="Rimuovi articolo" class="remove-btn p-1.5 rounded text-on-surface-variant hover:text-error hover:bg-error-container/40 transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">delete_outline</span>
+</button>
+</div>
+<div class="flex items-center justify-between mt-4">
+<div class="flex items-center gap-1 bg-surface-container-low border border-primary-container/60 rounded-sm p-1">
+<button aria-label="Diminuisci quantità" class="qty-minus w-8 h-8 rounded-sm flex items-center justify-center text-on-surface hover:bg-surface-container-high transition-colors font-bold" type="button">
+<span class="material-symbols-outlined text-[18px]">remove</span>
+</button>
+<span class="qty-val w-8 text-center text-base font-bold text-on-surface">1</span>
+<button aria-label="Aumenta quantità" class="qty-plus w-8 h-8 rounded-sm flex items-center justify-center text-on-surface hover:bg-surface-container-high transition-colors font-bold" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+<div class="text-right">
+<span class="item-total font-headline text-xl font-bold text-primary">€11,50</span>
+<span class="block text-xs text-on-surface-variant">€11,50 cad.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Empty Cart State (Hidden by default) -->
+<div class="hidden medieval-card rounded-sm p-10 text-center space-y-4" id="empty-cart-state">
+<span class="medieval-corner medieval-corner-tl"></span><span class="medieval-corner medieval-corner-tr"></span><span class="medieval-corner medieval-corner-bl"></span><span class="medieval-corner medieval-corner-br"></span>
+<div class="w-16 h-16 rounded-full bg-surface-container-high text-primary mx-auto flex items-center justify-center border border-primary-container/50">
+<span class="material-symbols-outlined text-[32px]">shopping_bag</span>
+</div>
+<h3 class="font-headline text-xl font-bold text-on-surface">Il tuo carrello è vuoto</h3>
+<p class="text-base text-on-surface-variant max-w-sm mx-auto">Esplora i nostri saponi naturali lavorati a freddo e trova la formula perfetta per la tua pelle.</p>
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-sm medieval-plaque-btn text-on-primary font-headline text-sm font-bold uppercase tracking-wider transition-all" data-path="catalogo" href="#catalogo">
+            Scopri il Catalogo
+          </a>
+</div>
+<!-- Botanical Guarantee Strip -->
+<div class="flex items-center justify-center gap-4 py-1" aria-hidden="true"><div class="h-px flex-1 bg-gradient-to-r from-transparent to-primary-container/70"></div><svg class="w-5 h-5 text-primary-container shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3" fill="#e2c37a"></circle><path d="M12 2v4M12 18v4M2 12h4M18 12h4"></path></svg><div class="h-px flex-1 bg-gradient-to-l from-transparent to-primary-container/70"></div></div><div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+<div class="medieval-card rounded-sm p-4 flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary text-[22px]">eco</span>
+<div>
+<p class="font-headline text-xs font-bold text-on-surface">100% Plastic-Free</p>
+<p class="text-xs text-on-surface-variant">Packaging compostabile</p>
+</div>
+</div>
+<div class="medieval-card rounded-sm p-4 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container text-[22px]">spa</span>
+<div>
+<p class="font-headline text-xs font-bold text-on-surface">Lavorati a Freddo</p>
+<p class="text-xs text-on-surface-variant">Proprietà intatte</p>
+</div>
+</div>
+<div class="medieval-card rounded-sm p-4 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[22px]">replay</span>
+<div>
+<p class="font-headline text-xs font-bold text-on-surface">Reso Facile 30gg</p>
+<p class="text-xs text-on-surface-variant">Soddisfatti o rimborsati</p>
+</div>
+</div>
+</div>
+<!-- Ancient Saponification & Apothecary Packaging Note -->
+<div class="medieval-card rounded-sm p-6 flex items-start gap-4" style="background: linear-gradient(180deg, rgba(239, 222, 185, 0.55) 0%, rgba(244, 237, 228, 0.85) 100%);">
+<span class="medieval-corner medieval-corner-tl"></span><span class="medieval-corner medieval-corner-tr"></span><span class="medieval-corner medieval-corner-bl"></span><span class="medieval-corner medieval-corner-br"></span>
+
+<div class="space-y-1">
+<h4 class="font-headline text-sm font-bold text-primary uppercase tracking-wide">Antica Arte della Saponificazione &amp; Spedizione di Bottega</h4>
+<p class="text-sm text-on-surface-variant leading-relaxed">Ogni panetto matura lentamente su graticci di legno per sei settimane secondo l'antica ricetta a freddo. Per la spedizione, avvolgiamo i saponi in <strong class="text-on-surface">carta pergamena cerata</strong> e li leghiamo con <strong class="text-on-surface">spago di canapa grezza</strong>, proprio come nelle antiche spezierie medievali, per preservarne gli oli essenziali.</p>
+</div>
+</div>
+</div>
+<!-- Right Column: Order Summary & Quick Checkout -->
+<div class="lg:col-span-5 space-y-6">
+<!-- Order Summary Card -->
+<div class="medieval-card rounded-sm p-6 lg:p-8 space-y-6">
+<span class="medieval-corner medieval-corner-tl"></span><span class="medieval-corner medieval-corner-tr"></span><span class="medieval-corner medieval-corner-bl"></span><span class="medieval-corner medieval-corner-br"></span>
+<div class="flex items-center justify-between border-b-2 border-primary-container/40 pb-4">
+<h2 class="font-headline text-xl font-bold text-primary uppercase tracking-wide">Riepilogo Ordine</h2>
+<span class="material-symbols-outlined text-primary-container text-[22px]">receipt_long</span>
+</div>
+<!-- Promo Code -->
+<div class="space-y-2">
+<label class="font-headline text-xs font-bold uppercase tracking-wider text-on-surface-variant block" for="promo-input">Codice Sconto</label>
+<div class="flex gap-2">
+<input class="w-full px-4 py-2.5 rounded-sm bg-surface-container-lowest border border-primary-container/60 text-base text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:border-primary" id="promo-input" placeholder="Inserisci codice" type="text">
+<button class="px-4 py-2.5 rounded-sm bg-secondary border border-primary-container text-on-secondary font-headline text-xs font-bold uppercase tracking-wider hover:bg-primary transition-colors shrink-0" id="apply-promo-btn" type="button">
+                Applica
+              </button>
+</div>
+<div class="flex items-center justify-between text-sm">
+<span class="text-on-surface-variant">
+                Suggerimento: usa <button class="font-bold text-primary underline hover:text-primary-container cursor-pointer" id="hint-promo-btn" type="button">TERRA20</button> per il 20% di sconto
+              </span>
+<span class="font-semibold text-tertiary hidden" id="promo-feedback">Sconto 20% applicato!</span>
+</div>
+</div>
+<!-- Totals Breakdown -->
+<div class="space-y-3 pt-2 text-base">
+<div class="flex justify-between text-on-surface-variant">
+<span>Subtotale</span>
+<span class="font-semibold text-on-surface" id="summary-subtotal">€30,50</span>
+</div>
+<div class="hidden flex justify-between text-primary font-semibold" id="discount-row">
+<span>Sconto (TERRA20)</span>
+<span id="summary-discount">-€0,00</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>Spese di spedizione</span>
+<span class="font-semibold text-on-surface" id="summary-shipping">€4,90</span>
+</div>
+<div class="pt-3 bg-surface-container-high/90 border-2 border-primary-container/50 -mx-2 px-3 py-3 rounded-sm flex justify-between items-baseline">
+<span class="font-headline text-base font-bold text-on-surface uppercase tracking-wide">Totale</span>
+<div class="text-right">
+<span class="font-headline text-2xl font-bold text-primary" id="summary-total">€35,40</span>
+<span class="block text-xs text-on-surface-variant">IVA inclusa</span>
+</div>
+</div>
+</div>
+<!-- Quick Checkout Form -->
+<div class="flex items-center justify-center gap-3 py-1" aria-hidden="true"><div class="h-px flex-1 bg-gradient-to-r from-transparent via-primary-container to-primary-container/60"></div><svg class="w-6 h-6 text-primary-container shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3z" fill="#e2c37a" fill-opacity="0.4"></path></svg><div class="h-px flex-1 bg-gradient-to-l from-transparent via-primary-container to-primary-container/60"></div></div><form class="space-y-4 pt-2 border-t-2 border-primary-container/40" id="checkout-form">
+<div class="flex items-center justify-between pt-2">
+<h3 class="font-headline text-lg font-bold text-on-surface uppercase tracking-wide">Checkout Rapido</h3>
+<span class="font-headline text-[11px] font-bold text-on-primary-fixed bg-primary-fixed/80 border border-primary-container/60 px-2.5 py-1 rounded-sm uppercase">1 Minuto</span>
+</div>
+<div class="space-y-3">
+<div>
+<label class="text-sm font-semibold text-on-surface-variant block mb-1" for="checkout-name">Nome e Cognome</label>
+<input class="w-full px-4 py-2.5 rounded-sm bg-surface-container-lowest border border-primary-container/60 text-base text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none focus:border-primary" id="checkout-name" placeholder="Elena Rossi" required="" type="text">
+</div>
+<div>
+<label class="text-sm font-semibold text-on-surface-variant block mb-1" for="checkout-email">Email</label>
+<input class="w-full px-4 py-2.5 rounded-sm bg-surface-container-lowest border border-primary-container/60 text-base text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none focus:border-primary" id="checkout-email" placeholder="elena.rossi@esempio.it" required="" type="email">
+</div>
+<div>
+<label class="text-sm font-semibold text-on-surface-variant block mb-1" for="checkout-address">Indirizzo di spedizione</label>
+<input class="w-full px-4 py-2.5 rounded-sm bg-surface-container-lowest border border-primary-container/60 text-base text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none focus:border-primary" id="checkout-address" placeholder="Via Roma 42, 20121 Milano (MI)" required="" type="text">
+</div>
+<div>
+<span class="text-sm font-semibold text-on-surface-variant block mb-2">Metodo di pagamento</span>
+<div class="grid grid-cols-3 gap-2">
+<label class="cursor-pointer">
+<input checked="" class="peer sr-only" name="payment" type="radio" value="card">
+<div class="p-3 rounded-sm bg-surface-container-lowest border border-primary-container/60 peer-checked:bg-primary-fixed peer-checked:border-2 peer-checked:border-primary peer-checked:text-on-primary-fixed text-center transition-all shadow-sm">
+<span class="material-symbols-outlined text-[20px] block mx-auto mb-1">credit_card</span>
+<span class="font-headline text-xs font-bold block">Carta</span>
+</div>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="payment" type="radio" value="paypal">
+<div class="p-3 rounded-sm bg-surface-container-lowest border border-primary-container/60 peer-checked:bg-primary-fixed peer-checked:border-2 peer-checked:border-primary peer-checked:text-on-primary-fixed text-center transition-all shadow-sm">
+<span class="material-symbols-outlined text-[20px] block mx-auto mb-1">account_balance_wallet</span>
+<span class="font-headline text-xs font-bold block">PayPal</span>
+</div>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="payment" type="radio" value="applepay">
+<div class="p-3 rounded-sm bg-surface-container-lowest border border-primary-container/60 peer-checked:bg-primary-fixed peer-checked:border-2 peer-checked:border-primary peer-checked:text-on-primary-fixed text-center transition-all shadow-sm">
+<span class="material-symbols-outlined text-[20px] block mx-auto mb-1">smartphone</span>
+<span class="font-headline text-xs font-bold block">Apple Pay</span>
+</div>
+</label>
+</div>
+</div>
+</div>
+<button class="w-full py-3.5 px-6 rounded-sm medieval-plaque-btn text-on-primary font-headline font-bold text-base uppercase tracking-widest transition-all flex items-center justify-center gap-2 mt-2" id="submit-order-btn" type="submit">
+<span class="material-symbols-outlined text-[20px]">verified</span>
+              Completa l'Ordine
+            </button>
+<!-- Secure Payment Badges -->
+<div class="flex flex-wrap items-center justify-center gap-4 pt-2 text-xs text-on-surface-variant">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-tertiary">verified_user</span>
+                Pagamento Sicuro SSL 256-bit
+              </span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-primary-container">shield</span>
+                Dati Protetti
+              </span>
+</div>
+</form>
+<!-- Order Success Message (Hidden by default) -->
+<div class="hidden bg-primary-fixed border-2 border-primary text-on-primary-fixed rounded-sm p-6 text-center space-y-3" id="order-success">
+<div class="w-12 h-12 rounded-full bg-primary text-on-primary mx-auto flex items-center justify-center">
+<span class="material-symbols-outlined text-[26px]">check</span>
+</div>
+<h3 class="font-headline text-xl font-bold uppercase">Ordine Confermato!</h3>
+<p class="text-base">Grazie per aver scelto Terra Sapone. Riceverai a breve l'email di conferma con il tracciamento.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<script>
+  (function() {
+    const FREE_SHIPPING_THRESHOLD = 40.00;
+    const SHIPPING_COST = 4.90;
+    let discountRate = 0;
+
+    const formatEuro = (num) => {
+      return '\u20AC' + num.toFixed(2).replace('.', ',');
+    };
+
+    const updateCart = () => {
+      const items = document.querySelectorAll('.cart-item');
+      let subtotal = 0;
+
+      items.forEach(item => {
+        const price = parseFloat(item.dataset.price);
+        const qty = parseInt(item.dataset.qty, 10);
+        const itemTotal = price * qty;
+        subtotal += itemTotal;
+        item.querySelector('.qty-val').textContent = qty;
+        item.querySelector('.item-total').textContent = formatEuro(itemTotal);
+      });
+
+      const emptyState = document.getElementById('empty-cart-state');
+      const itemsContainer = document.getElementById('cart-items-container');
+      if (items.length === 0) {
+        emptyState.classList.remove('hidden');
+        itemsContainer.classList.add('hidden');
+      } else {
+        emptyState.classList.add('hidden');
+        itemsContainer.classList.remove('hidden');
+      }
+
+      // Free shipping progress
+      const remaining = Math.max(0, FREE_SHIPPING_THRESHOLD - subtotal);
+      const percent = Math.min(100, Math.round((subtotal / FREE_SHIPPING_THRESHOLD) * 100));
+      const shippingBar = document.getElementById('shipping-progress-bar');
+      const shippingMsg = document.getElementById('shipping-message');
+      const shippingPct = document.getElementById('shipping-percent');
+
+      shippingBar.style.width = percent + '%';
+      shippingPct.textContent = percent + '%';
+
+      if (subtotal === 0) {
+        shippingMsg.innerHTML = 'Aggiungi saponi per sbloccare la <span class="text-primary font-bold">spedizione gratuita</span>!';
+      } else if (remaining > 0) {
+        shippingMsg.innerHTML = `Ti mancano solo <span class="text-primary font-bold">${formatEuro(remaining)}</span> per la spedizione gratuita!`;
+      } else {
+        shippingMsg.innerHTML = '<span class="text-tertiary font-bold">Complimenti!</span> Hai sbloccato la spedizione gratuita!';
+      }
+
+      // Discount & Totals
+      const discountAmount = subtotal * discountRate;
+      const discountedSubtotal = subtotal - discountAmount;
+      const shipping = (subtotal === 0 || subtotal >= FREE_SHIPPING_THRESHOLD) ? 0 : SHIPPING_COST;
+      const total = discountedSubtotal + shipping;
+
+      document.getElementById('summary-subtotal').textContent = formatEuro(subtotal);
+      
+      const discountRow = document.getElementById('discount-row');
+      if (discountAmount > 0) {
+        discountRow.classList.remove('hidden');
+        document.getElementById('summary-discount').textContent = '-' + formatEuro(discountAmount);
+      } else {
+        discountRow.classList.add('hidden');
+      }
+
+      document.getElementById('summary-shipping').textContent = shipping === 0 ? 'Gratuita' : formatEuro(shipping);
+      document.getElementById('summary-total').textContent = formatEuro(total);
+    };
+
+    // Quantity & Remove listeners
+    document.getElementById('cart-items-container').addEventListener('click', (e) => {
+      const item = e.target.closest('.cart-item');
+      if (!item) return;
+
+      if (e.target.closest('.qty-plus')) {
+        item.dataset.qty = parseInt(item.dataset.qty, 10) + 1;
+        updateCart();
+      } else if (e.target.closest('.qty-minus')) {
+        const currentQty = parseInt(item.dataset.qty, 10);
+        if (currentQty > 1) {
+          item.dataset.qty = currentQty - 1;
+          updateCart();
+        }
+      } else if (e.target.closest('.remove-btn')) {
+        item.remove();
+        updateCart();
+      }
+    });
+
+    // Promo code logic
+    const applyPromo = () => {
+      const input = document.getElementById('promo-input');
+      const feedback = document.getElementById('promo-feedback');
+      if (input.value.trim().toUpperCase() === 'TERRA20') {
+        discountRate = 0.20;
+        feedback.classList.remove('hidden');
+        updateCart();
+      } else {
+        discountRate = 0;
+        feedback.classList.add('hidden');
+        updateCart();
+      }
+    };
+
+    document.getElementById('apply-promo-btn').addEventListener('click', applyPromo);
+    document.getElementById('hint-promo-btn').addEventListener('click', () => {
+      document.getElementById('promo-input').value = 'TERRA20';
+      applyPromo();
+    });
+
+    // Checkout form submit
+    document.getElementById('checkout-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('checkout-form').classList.add('hidden');
+      document.getElementById('order-success').classList.remove('hidden');
+    });
+
+    updateCart();
+  })();
+</script></main><footer class="relative z-10 w-full bg-surface-container-low/95 border-t-2 border-primary-container/60 py-16"><div class="max-w-7xl mx-auto px-6 lg:px-12 grid grid-cols-1 md:grid-cols-4 gap-10"><div class="space-y-4"><div class="flex items-center gap-2"><span class="font-headline text-xl font-bold text-primary uppercase tracking-wider">Terra Sapone</span></div><p class="text-base text-on-surface-variant leading-relaxed">Saponi solidi naturali lavorati a freddo con ingredienti botanici puri. 100% plastic-free, rispettosi della pelle e della terra.</p><div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-sm bg-primary-fixed text-on-primary-fixed font-headline text-xs font-bold border border-primary-container/50"><span class="material-symbols-outlined text-[16px]">eco</span>100% Plastic-Free</div></div><div class="space-y-3"><h3 class="font-headline text-sm font-bold uppercase tracking-wider text-on-surface">Link Rapidi</h3><ul class="space-y-2 text-base text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="home" href="#home">Home</a></li><li><a class="hover:text-primary transition-colors" data-path="catalogo" href="#catalogo">Catalogo Saponi</a></li><li><a class="hover:text-primary transition-colors" data-path="la-nostra-storia" href="#la-nostra-storia">La Nostra Storia</a></li><li><a class="hover:text-primary transition-colors" data-path="ricette-antiche" href="#ricette-antiche">Ricette Antiche</a></li><li><a class="hover:text-primary transition-colors" data-path="carrello" href="#carrello">Carrello</a></li></ul></div><div class="space-y-3"><h3 class="font-headline text-sm font-bold uppercase tracking-wider text-on-surface">Valori</h3><ul class="space-y-2 text-base text-on-surface-variant"><li class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px] text-primary-container">spa</span>Saponificazione a freddo</li><li class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px] text-tertiary">recycling</span>Packaging compostabile</li><li class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px] text-primary">cruelty_free</span>Cruelty-free &amp; Vegan</li></ul></div><div class="space-y-3"><h3 class="font-headline text-sm font-bold uppercase tracking-wider text-on-surface">Newsletter</h3><p class="text-base text-on-surface-variant">Ricevi storie botaniche e novità sulle nostre edizioni stagionali.</p><form class="flex gap-2"><input class="w-full px-4 py-2.5 rounded-sm bg-surface-container-lowest border border-primary-container/60 text-base text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:border-primary" placeholder="La tua email" type="email"><button class="px-4 py-2.5 rounded-sm medieval-plaque-btn text-on-primary font-headline text-xs font-bold uppercase tracking-wider transition-all" type="submit">Iscriviti</button></form></div></div><div class="max-w-7xl mx-auto px-6 lg:px-12 mt-12 pt-8 border-t border-primary-container/40 text-center text-sm text-on-surface-variant">© 2025 Terra Sapone. Tutti i diritti riservati.</div></footer>
+
+
+
+
+
+
+</body></html>

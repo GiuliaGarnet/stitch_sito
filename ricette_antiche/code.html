@@ -1,0 +1,473 @@
+<!DOCTYPE html><html lang="it"><head></head><body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-secondary-container selection:text-on-secondary-fixed"><svg class="inline-defs-container" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden"></svg>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Ricette Antiche — Terra Sapone</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary-fixed-variant": "#50462a",
+            "on-primary-fixed": "#251a00",
+            "surface-tint": "#725b1d",
+            "inverse-surface": "#33302a",
+            "primary": "#725b1d",
+            "surface-bright": "#fff8f2",
+            "primary-container": "#8d7433",
+            "on-secondary-fixed": "#231b04",
+            "outline-variant": "#cfc5b4",
+            "on-surface": "#1e1b16",
+            "inverse-primary": "#e2c37a",
+            "tertiary-container": "#637b5c",
+            "surface-container-high": "#eee7de",
+            "secondary-fixed": "#f2e1bc",
+            "primary-fixed": "#ffdf94",
+            "error": "#ba1a1a",
+            "on-error": "#ffffff",
+            "on-secondary": "#ffffff",
+            "tertiary": "#4a6245",
+            "tertiary-fixed-dim": "#b3ceaa",
+            "background": "#fff8f2",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-low": "#faf2ea",
+            "on-tertiary-fixed-variant": "#364d31",
+            "primary-fixed-dim": "#e2c37a",
+            "on-secondary-container": "#6e6144",
+            "on-primary-container": "#080500",
+            "surface": "#fff8f2",
+            "surface-variant": "#e9e1d9",
+            "inverse-on-surface": "#f7f0e7",
+            "on-tertiary": "#ffffff",
+            "surface-container-highest": "#e9e1d9",
+            "on-surface-variant": "#4c4639",
+            "on-primary": "#ffffff",
+            "secondary-fixed-dim": "#d5c5a1",
+            "on-primary-fixed-variant": "#594404",
+            "error-container": "#ffdad6",
+            "on-tertiary-container": "#f8fff0",
+            "tertiary-fixed": "#cfeac5",
+            "on-background": "#1e1b16",
+            "on-error-container": "#93000a",
+            "surface-dim": "#e0d9d0",
+            "outline": "#7e7667",
+            "on-tertiary-fixed": "#0b2009",
+            "secondary": "#695d40",
+            "secondary-container": "#efdeb9",
+            "surface-container": "#f4ede4"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem",
+            "space-md": "1rem",
+            "gutter": "1.5rem",
+            "margin": "2rem",
+            "space-xl": "2.5rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "headline-md": ["Inter"],
+            "label-sm": ["Inter"],
+            "label-md": ["Inter"],
+            "headline-sm": ["Inter"],
+            "body-lg": ["Inter"],
+            "headline-lg": ["Inter"],
+            "body-sm": ["Inter"],
+            "label-lg": ["Inter"],
+            "body-md": ["Inter"]
+          },
+          "fontSize": {
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "500" }],
+            "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .parchment-double-border {
+      box-shadow: inset 0 0 0 1px #8d7433, inset 0 0 0 5px #faf2ea, inset 0 0 0 6px #cfc5b4;
+    }
+    .drop-cap::first-letter {
+      float: left;
+      font-size: 3.25rem;
+      line-height: 0.85;
+      padding-right: 0.65rem;
+      padding-top: 0.25rem;
+      font-weight: 700;
+      color: #725b1d;
+    }
+  </style>
+
+
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 w-full bg-surface-container-low dark:bg-inverse-surface border-b border-outline-variant dark:border-outline">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-8 py-4">
+<a class="text-headline-md font-headline-md font-semibold text-primary dark:text-inverse-primary tracking-tight flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-primary-container">spa</span>
+<span>Terra Sapone</span>
+</a>
+<nav aria-label="Navigazione principale" class="hidden md:flex items-center gap-8">
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 active:scale-95" href="#">Home</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 active:scale-95" href="#catalogo">Catalogo</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 active:scale-95" href="#storia">La Nostra Storia</a>
+<a aria-current="page" class="text-label-lg font-label-lg text-primary dark:text-inverse-primary font-semibold border-b-2 border-primary dark:border-inverse-primary pb-1 hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#ricettario">Ricette Antiche</a>
+</nav>
+<div class="flex items-center gap-4">
+<a aria-label="Carrello" class="p-2 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors duration-200 active:scale-95 relative" href="#carrello"><span class="material-symbols-outlined">shopping_cart</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-primary-container"></span></a>
+<button aria-label="Profilo" class="p-2 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors duration-200 active:scale-95" type="button">
+<span class="material-symbols-outlined">person</span>
+</button>
+<button aria-label="Apri menu" class="md:hidden p-2 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors duration-200" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Navigation Drawer -->
+<div class="hidden md:hidden bg-surface-container-low border-t border-outline-variant px-8 py-4 space-y-3" id="mobile-menu">
+<a class="block text-label-lg font-label-lg text-on-surface-variant hover:text-primary py-1" href="#">Home</a>
+<a class="block text-label-lg font-label-lg text-on-surface-variant hover:text-primary py-1" href="#catalogo">Catalogo</a>
+<a class="block text-label-lg font-label-lg text-on-surface-variant hover:text-primary py-1" href="#storia">La Nostra Storia</a>
+<a class="block text-label-lg font-label-lg text-primary font-semibold py-1" href="#ricettario">Ricette Antiche</a>
+</div>
+</header>
+<main class="relative overflow-hidden">
+<!-- Subtle Background Woodcut Watermarks -->
+<div aria-hidden="true" class="pointer-events-none absolute inset-0 z-0 overflow-hidden" style="background-image: radial-gradient(circle at 18% 12%, rgba(141, 116, 51, 0.14) 0%, transparent 48%), radial-gradient(circle at 82% 35%, rgba(114, 91, 29, 0.12) 0%, transparent 52%), radial-gradient(circle at 25% 75%, rgba(74, 98, 69, 0.09) 0%, transparent 48%), radial-gradient(circle, rgba(207, 197, 180, 0.18) 0%, transparent 70%), repeating-linear-gradient(0deg, rgba(114, 91, 29, 0.024) 0px, rgba(114, 91, 29, 0.024) 1px, transparent 1px, transparent 26px);"><svg class="w-full h-full opacity-20" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none"><defs><pattern id="codex-grain" width="120" height="120" patternUnits="userSpaceOnUse"><circle cx="18" cy="24" r="0.8" fill="#725b1d" opacity="0.4"></circle><circle cx="74" cy="52" r="0.6" fill="#8d7433" opacity="0.35"></circle><circle cx="45" cy="96" r="0.9" fill="#725b1d" opacity="0.3"></circle><circle cx="105" cy="15" r="0.7" fill="#4a6245" opacity="0.3"></circle><path d="M0 60 Q30 57 60 60 T120 60" stroke="#8d7433" stroke-width="0.5" fill="none" opacity="0.28"></path></pattern></defs><rect width="100%" height="100%" fill="url(#codex-grain)"></rect></svg><svg class="absolute top-12 left-4 w-48 h-64 text-primary-container opacity-25" viewBox="0 0 120 160" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M60 150 C58 110 62 70 60 20"></path><path d="M60 125 C40 115 28 100 22 85 C35 90 48 102 60 115"></path><path d="M60 105 C80 95 92 80 98 65 C85 70 72 82 60 95"></path><path d="M60 80 C42 70 32 58 26 45 C38 50 50 60 60 72"></path><path d="M60 60 C78 52 88 40 92 28 C80 34 70 44 60 54"></path><circle cx="60" cy="16" r="4"></circle><circle cx="53" cy="24" r="3"></circle><circle cx="67" cy="26" r="3"></circle></svg><svg class="absolute top-44 right-6 w-52 h-52 text-primary-container opacity-25" viewBox="0 0 140 140" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="70" cy="70" r="26"></circle><circle cx="70" cy="70" r="34" stroke-dasharray="3 4"></circle><path d="M70 10 L70 32 M70 108 L70 130 M10 70 L32 70 M108 70 L130 70 M28 28 L44 44 M96 96 L112 112 M112 28 L96 44 M44 96 L28 112"></path></svg><svg class="absolute top-1/2 left-4 w-44 h-60 text-tertiary opacity-25" viewBox="0 0 120 160" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M60 145 L60 35"></path><path d="M60 110 C38 105 26 88 30 70 C44 76 54 90 60 102"></path><path d="M60 85 C82 80 94 64 90 46 C76 52 66 66 60 78"></path><circle cx="60" cy="28" r="10"></circle><circle cx="60" cy="28" r="4"></circle></svg><svg class="absolute bottom-36 right-6 w-48 h-56 text-primary-container opacity-25" viewBox="0 0 120 140" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M30 95 C30 115 90 115 90 95 L82 65 L38 65 Z"></path><ellipse cx="60" cy="65" rx="22" ry="6"></ellipse><path d="M68 62 L88 26" stroke-width="2"></path><path d="M24 115 L96 115"></path></svg><div class="absolute top-24 left-10 font-serif italic text-primary opacity-30 text-body-sm -rotate-3 select-none">Folio IV · De Saponaria Monastica</div><div class="absolute top-1/3 right-10 font-serif italic text-primary opacity-30 text-body-sm rotate-2 select-none">Lavandula officinalis · Maceratio XL dies</div><div class="absolute top-2/3 left-12 font-serif italic text-tertiary opacity-30 text-body-sm -rotate-2 select-none">Aqua lixivia &amp; oleum olivae</div><div class="absolute bottom-24 right-14 font-serif italic text-primary opacity-30 text-body-sm rotate-1 select-none">Sub sigillo abbatiae · A.D. MCCL</div></div>
+<!-- Intro Section: Codex Saponaria -->
+<section class="relative max-w-7xl mx-auto px-8 pt-12 pb-16">
+<div class="bg-surface-container-low parchment-double-border rounded-xl p-8 md:p-14 relative">
+<!-- Corner Heraldic Ornaments -->
+<span aria-hidden="true" class="material-symbols-outlined absolute top-3 left-3 text-primary-container text-body-lg">flare</span>
+<span aria-hidden="true" class="material-symbols-outlined absolute top-3 right-3 text-primary-container text-body-lg">flare</span>
+<span aria-hidden="true" class="material-symbols-outlined absolute bottom-3 left-3 text-primary-container text-body-lg">flare</span>
+<span aria-hidden="true" class="material-symbols-outlined absolute bottom-3 right-3 text-primary-container text-body-lg">flare</span>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+<div class="lg:col-span-7 space-y-5">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container border border-outline-variant">
+<span class="material-symbols-outlined text-label-md">menu_book</span>
+<span class="font-label-md text-label-md tracking-wider">CODEX SAPONARIA · ERBARIO MONASTICO</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight"><span class="inline-flex items-center justify-center relative w-14 h-14 mr-3 align-middle font-serif font-semibold text-primary bg-secondary-container rounded-lg parchment-double-border select-none" style="font-size: 2.25rem; line-height: 1;"><span aria-hidden="true" class="absolute top-1 left-1 w-1 h-1 rounded-full bg-primary-container"></span><span aria-hidden="true" class="absolute top-1 right-1 w-1 h-1 rounded-full bg-primary-container"></span><span aria-hidden="true" class="absolute bottom-1 left-1 w-1 h-1 rounded-full bg-primary-container"></span><span aria-hidden="true" class="absolute bottom-1 right-1 w-1 h-1 rounded-full bg-primary-container"></span>R</span>ICETTE ANTICHE D'ABBAZIA</h1>
+<p class="drop-cap font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+              Custodite nei silenziosi scriptoria medievali, le nostre formule nascono dall'incontro tra la sapienza erboristica dei monaci speziali e la purezza della terra. Ogni panetto prende vita attraverso la lenta saponificazione a freddo con liscivia naturale di cenere di faggio e oli vegetali spremuti a pietra, preservando intatte le virtù officinali di fiori, resine e radici.
+            </p>
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<a class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors duration-200" href="#ricettario">
+<span>Sfoglia il Ricettario</span>
+<span class="material-symbols-outlined text-label-lg">arrow_downward</span>
+</a>
+<a class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg border border-outline-variant bg-surface text-on-surface font-label-lg text-label-lg hover:border-primary hover:text-primary transition-colors duration-200" href="#nozioni">
+<span class="material-symbols-outlined text-label-lg">eco</span>
+<span>Liscivia &amp; Erbe</span>
+</a>
+</div>
+</div>
+<div class="lg:col-span-5">
+<div class="relative rounded-xl overflow-hidden border-2 border-primary-container bg-surface-container p-2">
+<img class="w-full h-72 md:h-80 object-cover rounded-lg" data-alt="An illuminated medieval herbal manuscript page resting on an aged wooden apothecary table, surrounded by dried lavender bundles, a stone mortar and pestle, and a block of handmade olive oil soap. Soft warm natural light illuminates the parchment texture, muted gold accents, and earthy neutral tones in a refined modern corporate editorial style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDu5RxDedkof1l8CKTfT4UYCC_T32zb7jS5XWHHYrThjYVQPmI1_asGa8_mz9UyEztlZJTu28zh6Fyo18129pVWkFOGmR573Nyqo4mZtxIBpQjGH_Qloig2KClzdaHswC0u_k-cbuKwkCbXDLP71AlwAcEpLoeDELPhO09On1sB2hHMW8s0j91IC1_mXw0dZBbIqgKohMKpQWFZe_XJdUs7WgjCybe53NQdYZDbEQ">
+<div class="mt-2 px-2 py-1 flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant">
+<span>Folio IV · Spezieria Monastica</span>
+<span>Anno Domini MCCL</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Section: Il Ricettario della Spezieria -->
+<section class="relative max-w-7xl mx-auto px-8 py-12" id="ricettario">
+<div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+<span class="font-label-md text-label-md text-primary tracking-wider">FORMULARIUM HISTORICUM</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Il Ricettario della Spezieria</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Quattro preparazioni storiche riprodotte fedelmente secondo gli antichi pesi d'abbazia, stagionate lentamente per quaranta giorni su graticci di legno di castagno.
+        </p>
+<div aria-hidden="true" class="flex items-center justify-center gap-3 text-primary-container pt-2 select-none"><span class="w-12 border-t border-outline-variant"></span><span class="font-serif text-body-md">✦ ❦ ✦</span><span class="w-12 border-t border-outline-variant"></span></div></div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Recipe Card 1 -->
+<article class="bg-surface-container-low parchment-double-border rounded-xl p-6 md:p-8 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-0.5 relative"><span aria-hidden="true" class="absolute top-2 left-3 text-primary-container text-body-sm pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute top-2 right-3 text-primary-container text-body-sm pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute bottom-2 left-3 text-primary-container text-body-sm pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute bottom-2 right-3 text-primary-container text-body-sm pointer-events-none select-none">✦</span>
+<div>
+<div class="flex items-center justify-between gap-4 mb-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-label-sm">spa</span>
+<span>Formula I · Lenitiva</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">40 giorni su graticci di legno</span>
+</div>
+<div class="rounded-lg overflow-hidden border border-outline-variant mb-5">
+<img class="w-full h-52 object-cover" data-alt="Artisanal handmade lavender soap bar resting on warm cream parchment paper with dried purple lavender stems and a small brass apothecary weight. Soft diffused studio lighting, warm stone and muted gold color palette, refined earthy aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA69-6T_K_mVTFo5mLaOZnlfymgaONhmcjyUMuthanKhdFqjjHSKPwL8ZaE5_2UACh6V_GpnM6H_mDzBiWyaGs7k1blo5T_w6C-A95_ruNSVjyxBkkmHxudKde432HUgI3GQMSE2ouqdkIbOIgu0iJZM3RRaQ3HuK1yOhLV-6xP7lii0i9y5DlTsyFowsv_mEpQk8izl3tKsKCdRON1-IZcyDOBaKguSCVQwTlL0A">
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Sapone alla Lavanda d'Abbazia</h3>
+<p class="drop-cap font-body-md text-body-md text-on-surface-variant mb-5">
+              Raccolta all'alba nei chiostri soleggiati, la spiga di lavanda viene infusa a lungo in olio d'oliva spremuto a pietra per donare quiete alla mente e sollievo alle pelli arrossate.
+            </p>
+</div>
+<div class="border-t border-outline-variant pt-4 space-y-3">
+<div class="grid grid-cols-2 gap-3 text-body-sm font-body-sm">
+<div class="bg-surface p-3 rounded-lg border border-outline-variant">
+<span class="block font-label-sm text-label-sm text-primary mb-1">Dosi Antiche</span>
+<span class="text-on-surface">III libre d'olio d'oliva, I oncia di fiori di lavanda, liscivia di faggio</span>
+</div>
+<div class="bg-surface p-3 rounded-lg border border-outline-variant">
+<span class="block font-label-sm text-label-sm text-tertiary mb-1">Proprietà</span>
+<span class="text-on-surface">Calmante, riequilibrante e delicatamente antisettico</span>
+</div>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors duration-200" href="#dettaglio-prodotto"><span>Vedi nel Catalogo</span><span class="material-symbols-outlined text-label-lg">arrow_forward</span></a></div>
+</article>
+<!-- Recipe Card 2 -->
+<article class="bg-surface-container-low parchment-double-border rounded-xl p-6 md:p-8 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-0.5 relative"><span aria-hidden="true" class="absolute top-2 left-3 text-primary-container text-body-sm pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute top-2 right-3 text-primary-container text-body-sm pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute bottom-2 left-3 text-primary-container text-body-sm pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute bottom-2 right-3 text-primary-container text-body-sm pointer-events-none select-none">✦</span>
+<div>
+<div class="flex items-center justify-between gap-4 mb-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-label-sm">hive</span>
+<span>Formula II · Nutriente</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">40 giorni su graticci di legno</span>
+</div>
+<div class="rounded-lg overflow-hidden border border-outline-variant mb-5">
+<img class="w-full h-52 object-cover" data-alt="Golden handmade honey and cinnamon soap bar beside a raw honeycomb piece and rolled cinnamon bark sticks on a warm parchment surface. Soft natural lighting, muted gold and warm neutral tones, clean artisanal editorial photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBlGmOVIs-9HszDSi5HME8kdT3MXSVZBDojaV5LVIpJ1JiXZoDKZbkpD40LgIg0V3PxJ7UyRNcBfWJvZYfnGlx0uBvIQ86atRFeboRwnXV5SIb7d-xMS4z3eLktSIJhnW_Q6FUBuIGiupgpYjHl1ohKycnSfXwLHiY2ZiIClJxXWBOeU_uqwYqK41o8FlzETbhaKB680Vx_yhnHDtB0E96hvrw8JkUWpoT3_2qBA">
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Sapone al Miele e Cannella</h3>
+<p class="drop-cap font-body-md text-body-md text-on-surface-variant mb-5">
+              Il nettare dorato degli apiari monastici si fonde con la corteccia speziata d'Oriente, creando una schiuma cremosa che nutre in profondità e risveglia la vitalità cutanea.
+            </p>
+</div>
+<div class="border-t border-outline-variant pt-4 space-y-3">
+<div class="grid grid-cols-2 gap-3 text-body-sm font-body-sm">
+<div class="bg-surface p-3 rounded-lg border border-outline-variant">
+<span class="block font-label-sm text-label-sm text-primary mb-1">Dosi Antiche</span>
+<span class="text-on-surface">II libre d'olio vergine, IV dramme di miele grezzo, polvere di cannella</span>
+</div>
+<div class="bg-surface p-3 rounded-lg border border-outline-variant">
+<span class="block font-label-sm text-label-sm text-tertiary mb-1">Proprietà</span>
+<span class="text-on-surface">Emolliente, protettivo e leggermente tonificante</span>
+</div>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors duration-200" href="#dettaglio-prodotto"><span>Vedi nel Catalogo</span><span class="material-symbols-outlined text-label-lg">arrow_forward</span></a></div>
+</article>
+<!-- Recipe Card 3 -->
+<article class="bg-surface-container-low parchment-double-border rounded-xl p-6 md:p-8 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-0.5 relative"><span aria-hidden="true" class="absolute top-2 left-3 text-primary-container text-body-sm pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute top-2 right-3 text-primary-container text-body-sm pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute bottom-2 left-3 text-primary-container text-body-sm pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute bottom-2 right-3 text-primary-container text-body-sm pointer-events-none select-none">✦</span>
+<div>
+<div class="flex items-center justify-between gap-4 mb-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-label-sm">water_drop</span>
+<span>Formula III · Addolcente</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">40 giorni su graticci di legno</span>
+</div>
+<div class="rounded-lg overflow-hidden border border-outline-variant mb-5">
+<img class="w-full h-52 object-cover" data-alt="Creamy ivory handmade goat milk soap bars stacked neatly on a linen cloth over warm stone, accompanied by dried chamomile blossoms. Soft high-key lighting, serene minimalist aesthetic with warm neutral and muted gold tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuuboKNb6wKYGus3qbTACSK5JbsftIm9MjcLeMzFa01TS8bJsMDbgsQNNK4bl7YGHmHWEDb144FA6oJyAf0FMx2y4tyD1n1z9bkuNR9Nr9abJQJzFZAR7HV4nEMGhtwORuqcIhd-ZPBCc8DhJwaJceOENtNUeFdTfRhZPvEUJKDd9C5leGgFLjqphdZwaD-1H6PTaSGOsAmX0LUNdxfs0Z9Q21xWIO-xDIBdkvJg">
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Sapone al Latte di Capra</h3>
+<p class="drop-cap font-body-md text-body-md text-on-surface-variant mb-5">
+              Preparato secondo l'uso delle antiche infermerie, il latte fresco sostituisce parte dell'acqua di liscivia per offrire una carezza lattea ideale alle pelli più fragili e sensibili.
+            </p>
+</div>
+<div class="border-t border-outline-variant pt-4 space-y-3">
+<div class="grid grid-cols-2 gap-3 text-body-sm font-body-sm">
+<div class="bg-surface p-3 rounded-lg border border-outline-variant">
+<span class="block font-label-sm text-label-sm text-primary mb-1">Dosi Antiche</span>
+<span class="text-on-surface">III libre d'olio dolce, I foglietta di latte fresco, cera d'api</span>
+</div>
+<div class="bg-surface p-3 rounded-lg border border-outline-variant">
+<span class="block font-label-sm text-label-sm text-tertiary mb-1">Proprietà</span>
+<span class="text-on-surface">Ultra-delicato, idratante e restitutivo del film lipidico</span>
+</div>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors duration-200" href="#dettaglio-prodotto"><span>Vedi nel Catalogo</span><span class="material-symbols-outlined text-label-lg">arrow_forward</span></a></div>
+</article>
+<!-- Recipe Card 4 -->
+<article class="bg-surface-container-low parchment-double-border rounded-xl p-6 md:p-8 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-0.5 relative"><span aria-hidden="true" class="absolute top-2 left-3 text-primary-container text-body-sm pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute top-2 right-3 text-primary-container text-body-sm pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute bottom-2 left-3 text-primary-container text-body-sm pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute bottom-2 right-3 text-primary-container text-body-sm pointer-events-none select-none">✦</span>
+<div>
+<div class="flex items-center justify-between gap-4 mb-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm border border-outline-variant">
+<span class="material-symbols-outlined text-label-sm">grain</span>
+<span>Formula IV · Esfoliante</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">40 giorni su graticci di legno</span>
+</div>
+<div class="rounded-lg overflow-hidden border border-outline-variant mb-5">
+<img class="w-full h-52 object-cover" data-alt="Textured dark earthy handmade coffee and clay scrub soap bar resting on a stone mortar with roasted coffee beans and natural clay powder. Warm directional lighting, rich earthy browns, warm parchment, and muted gold accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2OFX9QFieoIVBnay3sKEG24MPoDL2xmt4-t7klVHWSPxOAB-L-guqrlpZe4gN2db5mKf0eWP7MQpgi7IC7_DHTzusTmN3K4sdBm4IhLx4BGsnjKJezL93Ti9n0E3y3ENjv0v-w5OFZRde0CtEK1QjWyDVnju_BwK50eAWRIE3QDvq5Tq6k8cqcneDHS0D0u9ZGyz7Gk7ApIDwFIigbkaJHiTKxR29UC1H3Cm-Dg">
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Sapone Scrub al Caffè e Argilla</h3>
+<p class="drop-cap font-body-md text-body-md text-on-surface-variant mb-5">
+              Terra purificante e grani tostati finemente macinati nel mortaio di pietra: un rimedio vigoroso per rinnovare l'epidermide, liberare i pori e restituire luminosità.
+            </p>
+</div>
+<div class="border-t border-outline-variant pt-4 space-y-3">
+<div class="grid grid-cols-2 gap-3 text-body-sm font-body-sm">
+<div class="bg-surface p-3 rounded-lg border border-outline-variant">
+<span class="block font-label-sm text-label-sm text-primary mb-1">Dosi Antiche</span>
+<span class="text-on-surface">II libre d'olio d'oliva, II once d'argilla ventilata, caffè macinato</span>
+</div>
+<div class="bg-surface p-3 rounded-lg border border-outline-variant">
+<span class="block font-label-sm text-label-sm text-tertiary mb-1">Proprietà</span>
+<span class="text-on-surface">Esfoliante naturale, purificante e stimolante</span>
+</div>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors duration-200" href="#dettaglio-prodotto"><span>Vedi nel Catalogo</span><span class="material-symbols-outlined text-label-lg">arrow_forward</span></a></div>
+</article>
+<article class="bg-surface-container-low parchment-double-border rounded-xl p-6 md:p-8 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-0.5 relative"><span aria-hidden="true" class="absolute top-2 left-3 text-primary-container text-body-sm pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute top-2 right-3 text-primary-container text-body-sm pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute bottom-2 left-3 text-primary-container text-body-sm pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute bottom-2 right-3 text-primary-container text-body-sm pointer-events-none select-none">✦</span><div><div class="flex items-center justify-between gap-4 mb-4"><span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm"><span class="material-symbols-outlined text-label-sm">eco</span><span>Formula V · Anno Domini 1340</span></span><span class="font-label-sm text-label-sm text-on-surface-variant">40 giorni su graticci di legno</span></div><h3 class="font-headline-md text-headline-md text-on-surface mb-3">Sapone dei Monaci alle Erbe Officinali</h3><p class="drop-cap font-body-md text-body-md text-on-surface-variant mb-5">Trasmessa dai monaci erboristi del XIV secolo, questa preparazione unisce la forza purificante della liscivia di cenere di faggio alle virtù balsamiche del rosmarino e della salvia raccolti negli orti del chiostro.</p></div><div class="border-t border-outline-variant pt-4 space-y-3"><div class="grid grid-cols-2 gap-3 text-body-sm font-body-sm"><div class="bg-surface p-3 rounded-lg border border-outline-variant"><span class="block font-label-sm text-label-sm text-primary mb-1">Dosi Antiche</span><span class="text-on-surface">III libre d'olio d'oliva, cenere di faggio, II once di rosmarino e salvia</span></div><div class="bg-surface p-3 rounded-lg border border-outline-variant"><span class="block font-label-sm text-label-sm text-tertiary mb-1">Proprietà</span><span class="text-on-surface">Tonificante, dermopurificante e balsamico per la pelle</span></div></div><a class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors duration-200" href="#dettaglio-prodotto"><span>Vedi nel Catalogo</span><span class="material-symbols-outlined text-label-lg">arrow_forward</span></a></div></article><article class="bg-surface-container-low parchment-double-border rounded-xl p-6 md:p-8 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-0.5 relative"><span aria-hidden="true" class="absolute top-2 left-3 text-primary-container text-body-sm pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute top-2 right-3 text-primary-container text-body-sm pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute bottom-2 left-3 text-primary-container text-body-sm pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute bottom-2 right-3 text-primary-container text-body-sm pointer-events-none select-none">✦</span><div><div class="flex items-center justify-between gap-4 mb-4"><span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm"><span class="material-symbols-outlined text-label-sm">crown</span><span>Formula VI · XV Secolo</span></span><span class="font-label-sm text-label-sm text-on-surface-variant">40 giorni su graticci di legno</span></div><h3 class="font-headline-md text-headline-md text-on-surface mb-3">Sapone Reale di Castiglia</h3><p class="drop-cap font-body-md text-body-md text-on-surface-variant mb-5">Celebrato nelle corti rinascimentali per la sua straordinaria purezza, nasce esclusivamente dall'incontro tra olio vergine d'oliva di prima spremitura e pura acqua di fonte, senza aggiunta di grassi animali.</p></div><div class="border-t border-outline-variant pt-4 space-y-3"><div class="grid grid-cols-2 gap-3 text-body-sm font-body-sm"><div class="bg-surface p-3 rounded-lg border border-outline-variant"><span class="block font-label-sm text-label-sm text-primary mb-1">Dosi Antiche</span><span class="text-on-surface">IV libre d'olio vergine d'oliva, acqua pura di fonte, liscivia dolce</span></div><div class="bg-surface p-3 rounded-lg border border-outline-variant"><span class="block font-label-sm text-label-sm text-tertiary mb-1">Proprietà</span><span class="text-on-surface">Extra-delicato, ipoallergenico e adatto alle pelli più sensibili</span></div></div><a class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors duration-200" href="#dettaglio-prodotto"><span>Vedi nel Catalogo</span><span class="material-symbols-outlined text-label-lg">arrow_forward</span></a></div></article></div>
+</section><section class="relative max-w-7xl mx-auto px-8 py-8" id="arte-saponai"><div class="bg-surface-container-low parchment-double-border rounded-xl p-8 md:p-12 relative"><span aria-hidden="true" class="absolute top-3 left-3 text-primary-container text-body-md pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute top-3 right-3 text-primary-container text-body-md pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute bottom-3 left-3 text-primary-container text-body-md pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute bottom-3 right-3 text-primary-container text-body-md pointer-events-none select-none">✦</span><div class="text-center max-w-2xl mx-auto mb-8 space-y-2"><span class="font-label-md text-label-md text-primary tracking-wider">CHRONICA CORPORIS SAPONARIORUM</span><h2 class="font-headline-lg text-headline-lg text-on-surface">Note dall'Arte dei Saponai</h2><div aria-hidden="true" class="flex items-center justify-center gap-3 text-primary-container pt-2 select-none"><span class="w-12 border-t border-outline-variant"></span><span class="font-serif text-body-md">✦ ❦ ✦</span><span class="w-12 border-t border-outline-variant"></span></div></div><div class="grid grid-cols-1 md:grid-cols-3 gap-8"><div class="space-y-2"><h3 class="font-headline-sm text-headline-sm text-primary">Il Ranno di Cenere di Faggio</h3><p class="drop-cap font-body-md text-body-md text-on-surface-variant leading-relaxed">La preparazione della liscivia richiedeva pazienza e maestria: la cenere bianca di legno di faggio veniva pressata in tini di legno forati e irrorata lentamente con acqua piovana tiepida, raccogliendo un liquido limpido e alcalino detto ranno.</p></div><div class="space-y-2"><h3 class="font-headline-sm text-headline-sm text-primary">Quaranta Giorni di Stagionatura</h3><p class="drop-cap font-body-md text-body-md text-on-surface-variant leading-relaxed">Tagliati con filo di rame, i panetti riposavano per quaranta giorni su graticci di castagno in locali ventilati. Questo tempo sacro permetteva all'umidità in eccesso di evaporare e al sapone di raggiungere la perfetta dolcezza.</p></div><div class="space-y-2"><h3 class="font-headline-sm text-headline-sm text-primary">Le Corporazioni Medievali</h3><p class="drop-cap font-body-md text-body-md text-on-surface-variant leading-relaxed">Riuniti in potenti corporazioni d'arti e mestieri, i maestri saponai custodivano severi statuti che vietavano l'uso di grassi impuri, garantendo l'eccellenza di ogni panetto destinato alle spezierie e alle corti d'Europa.</p></div></div></div></section>
+<!-- Section: Nozioni Antiche: Liscivia & Erbe Officinali (3 Columns) -->
+<section class="relative max-w-7xl mx-auto px-8 py-12" id="nozioni">
+<div class="bg-surface-container rounded-xl border border-outline-variant p-8 md:p-12 parchment-double-border relative"><span aria-hidden="true" class="absolute top-3 left-3 text-primary-container text-body-md pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute top-3 right-3 text-primary-container text-body-md pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute bottom-3 left-3 text-primary-container text-body-md pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute bottom-3 right-3 text-primary-container text-body-md pointer-events-none select-none">✦</span>
+<div class="text-center max-w-2xl mx-auto mb-10 space-y-2">
+<span class="font-label-md text-label-md text-primary tracking-wider">ARS SAPONARIA</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Nozioni Antiche: Liscivia &amp; Erbe Officinali</h2>
+<div aria-hidden="true" class="flex items-center justify-center gap-3 text-primary-container pt-2 select-none"><span class="w-12 border-t border-outline-variant"></span><span class="font-serif text-body-md">✦ ❦ ✦</span><span class="w-12 border-t border-outline-variant"></span></div></div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-surface-container-low rounded-xl p-6 border border-outline-variant text-center space-y-4">
+<div class="w-14 h-14 mx-auto rounded-full bg-secondary-container border border-primary-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-size: 28px;">local_fire_department</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Liscivia di Cenere</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Ottenuta filtrando lentamente acqua piovana attraverso cenere pura di legno di faggio, secondo l'antico metodo del ranno per una saponificazione dolce.
+            </p>
+</div>
+<div class="bg-surface-container-low rounded-xl p-6 border border-outline-variant text-center space-y-4">
+<div class="w-14 h-14 mx-auto rounded-full bg-tertiary-fixed border border-tertiary flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined" style="font-size: 28px;">psychiatry</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Erbe Officinali</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Radici, fiori e foglie essiccati all'ombra su telai di lino, macerati a lungo negli oli vegetali per estrarne i principi attivi senza alterarne la delicatezza.
+            </p>
+</div>
+<div class="bg-surface-container-low rounded-xl p-6 border border-outline-variant text-center space-y-4">
+<div class="w-14 h-14 mx-auto rounded-full bg-primary-fixed border border-primary-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-size: 28px;">hourglass_top</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Stagionatura Lenta</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Quaranta giorni di riposo su graticci di legno aerati, durante i quali il sapone matura naturalmente, raggiungendo un pH equilibrato e una consistenza compatta.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Final Banner: Video & Catalogo -->
+<section class="relative max-w-7xl mx-auto px-8 pt-6 pb-16">
+<div class="bg-surface-container-low parchment-double-border rounded-xl p-8 md:p-12 flex flex-col lg:flex-row items-center justify-between gap-8 relative"><span aria-hidden="true" class="absolute top-3 left-3 text-primary-container text-body-md pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute top-3 right-3 text-primary-container text-body-md pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute bottom-3 left-3 text-primary-container text-body-md pointer-events-none select-none">✦</span><span aria-hidden="true" class="absolute bottom-3 right-3 text-primary-container text-body-md pointer-events-none select-none">✦</span>
+<div class="space-y-3 max-w-2xl">
+<span class="font-label-md text-label-md text-primary tracking-wider">ATELIER ARTIGIANALE</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Scopri il Metodo a Freddo e le Nostre Creazioni</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Osserva dal vivo la lavorazione nel nostro laboratorio e scegli il sapone d'abbazia più adatto alla tua pelle nel nostro catalogo completo.
+          </p>
+</div>
+<div class="flex flex-wrap items-center gap-4 shrink-0">
+<a class="inline-flex items-center gap-2 px-5 py-3 rounded-lg border border-primary-container bg-surface text-primary font-label-lg text-label-lg hover:bg-secondary-container transition-colors duration-200" href="#metodo-video">
+<span class="material-symbols-outlined">play_circle</span>
+<span>Il Metodo a Freddo</span>
+</a>
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors duration-200" href="#catalogo">
+<span class="material-symbols-outlined">storefront</span>
+<span>Catalogo Saponi</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-surface-container dark:bg-inverse-surface border-t border-outline-variant dark:border-outline">
+<div class="w-full max-w-7xl mx-auto px-8 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+<!-- Column 1: Brand -->
+<div class="space-y-3">
+<div class="flex items-center gap-2 text-headline-sm font-headline-sm font-semibold text-primary dark:text-inverse-primary">
+<span class="material-symbols-outlined text-primary-container">spa</span>
+<span>Terra Sapone</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Saponeria artigianale ispirata agli antichi erbari monastici. Ingredienti puri, lavorazione a freddo e rispetto per la terra.
+        </p>
+</div>
+<!-- Column 2: Link Rapidi -->
+<div class="space-y-3">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Link Rapidi</h4>
+<ul class="space-y-2 font-body-sm text-body-sm">
+<li><a class="text-on-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Home</a></li>
+<li><a class="text-on-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#catalogo">Catalogo Saponi</a></li>
+<li><a class="text-on-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#storia">La Nostra Storia</a></li>
+<li><a class="text-primary dark:text-inverse-primary font-semibold hover:text-primary transition-colors duration-200" href="#ricettario">Ricette Antiche</a></li>
+<li><a class="text-on-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#carrello">Carrello</a></li>
+</ul>
+</div>
+<!-- Column 3: Valori -->
+<div class="space-y-3">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Valori</h4>
+<ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-body-md">check_circle</span>
+<span>100% Naturale e Vegetale</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-body-md">check_circle</span>
+<span>Senza Olio di Palma</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-body-md">check_circle</span>
+<span>Stagionatura 40 Giorni</span>
+</li>
+</ul>
+</div>
+<!-- Column 4: Newsletter -->
+<div class="space-y-3">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Newsletter</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Ricevi le nuove ricette della spezieria e le edizioni stagionali.
+        </p>
+<form class="flex flex-col gap-2" onsubmit="event.preventDefault();">
+<input aria-label="Indirizzo email per la newsletter" class="w-full px-3 py-2 rounded-lg border border-outline-variant bg-surface text-body-sm font-body-sm text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none" placeholder="La tua email" type="email">
+<button class="w-full px-4 py-2 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors duration-200" type="submit">
+            Iscriviti
+          </button>
+</form>
+</div>
+</div>
+<div class="border-t border-outline-variant">
+<div class="max-w-7xl mx-auto px-8 py-4 flex flex-col sm:flex-row justify-between items-center gap-2 font-body-sm text-body-sm text-on-surface-variant">
+<span>© 2025 Terra Sapone. Tutti i diritti riservati.</span>
+<span>Fatto a mano in Italia</span>
+</div>
+</div>
+</footer>
+<script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+  </script>
+
+
+
+
+</body></html>
